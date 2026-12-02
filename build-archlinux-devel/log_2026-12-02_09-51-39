@@ -1,0 +1,130 @@
+2026-12-02 09:51:39.245942 +0000 > starting log
+2026-12-02 09:51:39.247453 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-02 09:51:39.247498 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-02 09:51:39.247512 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-02 09:51:39.247520 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-02 09:51:39.247530 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[38;5;246m>>   linux-kernel.[0m
+2026-12-02 09:51:39.247538 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[38;5;246m>>     commit-hash: c809a72c7ba8e82316ada57afd7a9de0130c077e.[0m
+2026-12-02 09:51:39.247636 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[38;5;246m>>     source-hash: b780b542be1a20e667be8491d7cfa72106d72b6bafa51c6c7b17d1ea08b32407157e9c37e10d18de519ef93fe2d3220958df54eaf1b6b3195e0085ea43ce2d74.[0m
+2026-12-02 09:51:39.247649 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-02 09:51:39.247657 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[38;5;246m>>   [<QubesDistribution vm-archlinux-rolling.x86_64>].[0m
+2026-12-02 09:51:39.247664 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-02 09:51:39.282443 +0000 build-archlinux-devel: .[38;5;246m09:51:39 .[96m[qb.fetch.linux-kernel] .[0mlinux-kernel: source already fetched. Updating..[0m
+2026-12-02 09:51:42.997826 +0000 build-archlinux-devel: .[38;5;246m09:51:42 .[96m[qb.fetch.linux-kernel.fetch] .[0mUsing executor qubes:disp2849..[0m
+2026-12-02 09:51:42.997966 +0000 build-archlinux-devel: .[38;5;246m09:51:42 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp2849 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-linux-kernel.git /builder/linux-kernel /builder/keyring /builder/plugins/fetch/keys --git-branch stable-6.18 --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-02 09:51:44.746463 +0000 build-archlinux-devel: .[38;5;246m09:51:44 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-02 09:51:44.746521 +0000 build-archlinux-devel: .[38;5;246m09:51:44 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m---> Good tag 8eaf17a076a17ec0feb50041125c4dfb73826a13..[0m
+2026-12-02 09:51:44.746533 +0000 build-archlinux-devel: .[38;5;246m09:51:44 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-02 09:51:44.746541 +0000 build-archlinux-devel: .[38;5;246m09:51:44 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m--> Merging....[0m
+2026-12-02 09:51:44.746548 +0000 build-archlinux-devel: .[38;5;246m09:51:44 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m--> Updating submodules.[0m
+2026-12-02 09:51:48.992063 +0000 build-archlinux-devel: .[38;5;246m09:51:48 .[96m[qb.fetch.linux-kernel] .[0mLog file: /home/user/builder-devel/logs/20261202T095138-linux-kernel.log.[0m
+2026-12-02 09:51:48.995014 +0000 build-archlinux-devel: .[38;5;246m09:51:48 .[96m[qb.fetch.linux-kernel] .[0mlinux-kernel: file linux-6.18.65.tar already downloaded. Skipping..[0m
+2026-12-02 09:51:49.006141 +0000 build-archlinux-devel: .[38;5;246m09:51:49 .[96m[qb.fetch.linux-kernel] .[38;5;246m['cd -- /builder', "git -C /builder/linux-kernel rev-parse 'HEAD^{}' >> hash", "git -C /builder/linux-kernel tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-02 09:51:56.296249 +0000 build-archlinux-devel: .[38;5;246m09:51:56 .[96m[qb.fetch.linux-kernel.fetch] .[0mUsing executor qubes:disp9203..[0m
+2026-12-02 09:51:56.296318 +0000 build-archlinux-devel: .[38;5;246m09:51:56 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp9203 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/linux-kernel rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/linux-kernel tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-02 09:52:10.422646 +0000 build-archlinux-devel: .[38;5;246m09:52:10 .[96m[qb.fetch.linux-kernel.fetch] .[0mUsing executor qubes:disp2810..[0m
+2026-12-02 09:52:10.422721 +0000 build-archlinux-devel: .[38;5;246m09:52:10 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp2810 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'rm -f -- /builder/modules && cd -- /builder && git -C /builder/linux-kernel/linux-utils rev-parse HEAD >> modules && git -C /builder/linux-kernel/dummy-psu rev-parse HEAD >> modules && git -C /builder/linux-kernel/dummy-backlight rev-parse HEAD >> modules && git -C /builder/linux-kernel/v4l2loopback rev-parse HEAD >> modules'.[0m
+2026-12-02 09:52:14.591790 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[0mUsing executor qubes:disp8186..[0m
+2026-12-02 09:52:14.592032 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp8186 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c '/builder/plugins/fetch/scripts/create-archive /builder/linux-kernel/linux-utils linux-utils-97271bab41f588b0.tar.gz linux-utils/ && /builder/plugins/fetch/scripts/create-archive /builder/linux-kernel/dummy-psu dummy-psu-49475d88d94e079b.tar.gz dummy-psu/ && /builder/plugins/fetch/scripts/create-archive /builder/linux-kernel/dummy-backlight dummy-backlight-33420931ad20f1e3.tar.gz dummy-backlight/ && /builder/plugins/fetch/scripts/create-archive /builder/linux-kernel/v4l2loopback v4l2loopback-a7e4a4dea36187ad.tar.gz v4l2loopback/'.[0m
+2026-12-02 09:52:14.664175 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-02 09:52:14.664268 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ head -1.[0m
+2026-12-02 09:52:14.664278 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-02 09:52:14.678981 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-02 09:52:14.679848 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-02 09:52:14.680267 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' /builder/linux-kernel/linux-utils = --no-gitignore ']'.[0m
+2026-12-02 09:52:14.680854 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel/linux-utils.[0m
+2026-12-02 09:52:14.681167 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel/linux-utils.[0m
+2026-12-02 09:52:14.681317 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-02 09:52:14.681659 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_TARBALL_NAME=linux-utils-97271bab41f588b0.tar.[0m
+2026-12-02 09:52:14.681892 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' xlinux-utils/ '!=' x ']'.[0m
+2026-12-02 09:52:14.682234 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=linux-utils/.[0m
+2026-12-02 09:52:14.682418 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ pushd /builder/linux-kernel/linux-utils.[0m
+2026-12-02 09:52:14.682812 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-02 09:52:14.683153 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/builder/linux-kernel/linux-utils ~.[0m
+2026-12-02 09:52:14.705340 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1603593639.[0m
+2026-12-02 09:52:14.706897 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-02 09:52:14.706998 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-02 09:52:14.707016 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-02 09:52:14.716151 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-02 09:52:14.716264 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ tar --sort=name --mtime=@1603593639 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%linux-utils/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude linux-utils-97271bab41f588b0.tar -cf linux-utils-97271bab41f588b0.tar ..[0m
+2026-12-02 09:52:14.722155 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-02 09:52:14.722208 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ gzip -fn linux-utils-97271bab41f588b0.tar.[0m
+2026-12-02 09:52:14.739148 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ popd.[0m
+2026-12-02 09:52:14.739293 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m~.[0m
+2026-12-02 09:52:14.749423 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ head -1.[0m
+2026-12-02 09:52:14.749551 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-02 09:52:14.749564 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-02 09:52:14.758911 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-02 09:52:14.759033 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-02 09:52:14.759049 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' /builder/linux-kernel/dummy-psu = --no-gitignore ']'.[0m
+2026-12-02 09:52:14.759391 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel/dummy-psu.[0m
+2026-12-02 09:52:14.766490 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel/dummy-psu.[0m
+2026-12-02 09:52:14.766581 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-02 09:52:14.766843 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_TARBALL_NAME=dummy-psu-49475d88d94e079b.tar.[0m
+2026-12-02 09:52:14.766983 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' xdummy-psu/ '!=' x ']'.[0m
+2026-12-02 09:52:14.767122 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=dummy-psu/.[0m
+2026-12-02 09:52:14.767325 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ pushd /builder/linux-kernel/dummy-psu.[0m
+2026-12-02 09:52:14.768020 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/builder/linux-kernel/dummy-psu ~.[0m
+2026-12-02 09:52:14.768314 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-02 09:52:14.768546 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1602292420.[0m
+2026-12-02 09:52:14.768637 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-02 09:52:14.769022 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-02 09:52:14.769107 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-02 09:52:14.769463 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-02 09:52:14.769637 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ tar --sort=name --mtime=@1602292420 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%dummy-psu/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude dummy-psu-49475d88d94e079b.tar -cf dummy-psu-49475d88d94e079b.tar ..[0m
+2026-12-02 09:52:14.771119 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-02 09:52:14.771178 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ gzip -fn dummy-psu-49475d88d94e079b.tar.[0m
+2026-12-02 09:52:14.773703 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ popd.[0m
+2026-12-02 09:52:14.773830 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m~.[0m
+2026-12-02 09:52:14.775248 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ head -1.[0m
+2026-12-02 09:52:14.775737 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-02 09:52:14.775973 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-02 09:52:14.779389 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-02 09:52:14.779775 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-02 09:52:14.779999 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' /builder/linux-kernel/dummy-backlight = --no-gitignore ']'.[0m
+2026-12-02 09:52:14.780143 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel/dummy-backlight.[0m
+2026-12-02 09:52:14.780645 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel/dummy-backlight.[0m
+2026-12-02 09:52:14.780833 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-02 09:52:14.780983 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_TARBALL_NAME=dummy-backlight-33420931ad20f1e3.tar.[0m
+2026-12-02 09:52:14.781131 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' xdummy-backlight/ '!=' x ']'.[0m
+2026-12-02 09:52:14.781487 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=dummy-backlight/.[0m
+2026-12-02 09:52:14.781727 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ pushd /builder/linux-kernel/dummy-backlight.[0m
+2026-12-02 09:52:14.782488 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-02 09:52:14.782527 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/builder/linux-kernel/dummy-backlight ~.[0m
+2026-12-02 09:52:14.782617 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1600607528.[0m
+2026-12-02 09:52:14.782628 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-02 09:52:14.782680 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-02 09:52:14.782691 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-02 09:52:14.786158 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-02 09:52:14.786371 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ tar --sort=name --mtime=@1600607528 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%dummy-backlight/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude dummy-backlight-33420931ad20f1e3.tar -cf dummy-backlight-33420931ad20f1e3.tar ..[0m
+2026-12-02 09:52:14.789058 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-02 09:52:14.789365 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ gzip -fn dummy-backlight-33420931ad20f1e3.tar.[0m
+2026-12-02 09:52:14.791847 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ popd.[0m
+2026-12-02 09:52:14.791890 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m~.[0m
+2026-12-02 09:52:14.793265 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-02 09:52:14.793287 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ head -1.[0m
+2026-12-02 09:52:14.793320 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-02 09:52:14.796321 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-02 09:52:14.796359 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-02 09:52:14.796394 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' /builder/linux-kernel/v4l2loopback = --no-gitignore ']'.[0m
+2026-12-02 09:52:14.796460 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel/v4l2loopback.[0m
+2026-12-02 09:52:14.797123 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel/v4l2loopback.[0m
+2026-12-02 09:52:14.797145 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-02 09:52:14.797177 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_TARBALL_NAME=v4l2loopback-a7e4a4dea36187ad.tar.[0m
+2026-12-02 09:52:14.797208 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' xv4l2loopback/ '!=' x ']'.[0m
+2026-12-02 09:52:14.797220 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=v4l2loopback/.[0m
+2026-12-02 09:52:14.797230 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ pushd /builder/linux-kernel/v4l2loopback.[0m
+2026-12-02 09:52:14.797384 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/builder/linux-kernel/v4l2loopback ~.[0m
+2026-12-02 09:52:14.797426 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-02 09:52:14.798754 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1763990111.[0m
+2026-12-02 09:52:14.801430 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-02 09:52:14.801466 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-02 09:52:14.802093 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-02 09:52:14.803889 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-02 09:52:14.803954 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ tar --sort=name --mtime=@1763990111 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%v4l2loopback/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude v4l2loopback-a7e4a4dea36187ad.tar -cf v4l2loopback-a7e4a4dea36187ad.tar ..[0m
+2026-12-02 09:52:14.811498 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-02 09:52:14.811558 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ gzip -fn v4l2loopback-a7e4a4dea36187ad.tar.[0m
+2026-12-02 09:52:14.824769 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ popd.[0m
+2026-12-02 09:52:14.824961 +0000 build-archlinux-devel: .[38;5;246m09:52:14 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m~.[0m
+2026-12-02 09:52:16.860100 +0000 build-archlinux-devel: .[38;5;246m09:52:16 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-02 09:52:16.860193 +0000 > closing log
