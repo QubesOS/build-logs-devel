@@ -1,0 +1,105 @@
+2026-12-06 15:33:40.348892 +0000 > starting log
+2026-12-06 15:33:40.349453 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-06 15:33:40.349471 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-06 15:33:40.349480 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-06 15:33:40.349487 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-06 15:33:40.349493 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[38;5;246m>>   linux-kernel-latest.[0m
+2026-12-06 15:33:40.349500 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[38;5;246m>>     commit-hash: 3510738e4f4bc461c07c8a6dc194664f575939ab.[0m
+2026-12-06 15:33:40.387933 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[38;5;246m>>     source-hash: 259534ed85ee548a2ab33ffabf52cc000f2dd3737d80464406bbcfd86e2b4579edd0841baaefe397276c5702b2aa8e5eb36b249ccdfeb29ed2fa05cd2c571c10.[0m
+2026-12-06 15:33:40.388009 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-06 15:33:40.388070 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[38;5;246m>>   [<QubesDistribution vm-debian-12.amd64>, <QubesDistribution vm-debian-13.amd64>, <QubesDistribution vm-debian-14.amd64>].[0m
+2026-12-06 15:33:40.388108 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-06 15:33:40.407230 +0000 build-debian-devel: .[38;5;246m15:33:40 .[96m[qb.fetch.linux-kernel-latest] .[0mlinux-kernel-latest: source already fetched. Updating..[0m
+2026-12-06 15:33:43.832914 +0000 build-debian-devel: .[38;5;246m15:33:43 .[96m[qb.fetch.linux-kernel-latest.fetch] .[0mUsing executor qubes:disp3778..[0m
+2026-12-06 15:33:43.833012 +0000 build-debian-devel: .[38;5;246m15:33:43 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp3778 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-linux-kernel /builder/linux-kernel-latest /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-06 15:33:50.449605 +0000 build-debian-devel: .[38;5;246m15:33:50 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-06 15:33:50.449700 +0000 build-debian-devel: .[38;5;246m15:33:50 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m---> Good tag 438be8bded617ad9f10cbc2182d7d94da8013d0a..[0m
+2026-12-06 15:33:50.449723 +0000 build-debian-devel: .[38;5;246m15:33:50 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-06 15:33:50.449739 +0000 build-debian-devel: .[38;5;246m15:33:50 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m--> Merging....[0m
+2026-12-06 15:33:50.449753 +0000 build-debian-devel: .[38;5;246m15:33:50 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m--> Updating submodules.[0m
+2026-12-06 15:33:54.921256 +0000 build-debian-devel: .[38;5;246m15:33:54 .[96m[qb.fetch.linux-kernel-latest] .[0mLog file: /home/user/builder-devel/logs/20261206T153323-linux-kernel-latest.log.[0m
+2026-12-06 15:33:54.923056 +0000 build-debian-devel: .[38;5;246m15:33:54 .[96m[qb.fetch.linux-kernel-latest] .[0mlinux-kernel-latest: file linux-7.3.6.tar already downloaded. Skipping..[0m
+2026-12-06 15:33:54.935291 +0000 build-debian-devel: .[38;5;246m15:33:54 .[96m[qb.fetch.linux-kernel-latest] .[38;5;246m['cd -- /builder', "git -C /builder/linux-kernel-latest rev-parse 'HEAD^{}' >> hash", "git -C /builder/linux-kernel-latest tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-06 15:33:56.842625 +0000 build-debian-devel: .[38;5;246m15:33:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[0mUsing executor qubes:disp2491..[0m
+2026-12-06 15:33:56.842688 +0000 build-debian-devel: .[38;5;246m15:33:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp2491 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/linux-kernel-latest rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/linux-kernel-latest tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-06 15:34:07.128735 +0000 build-debian-devel: .[38;5;246m15:34:07 .[96m[qb.fetch.linux-kernel-latest.fetch] .[0mUsing executor qubes:disp264..[0m
+2026-12-06 15:34:07.128853 +0000 build-debian-devel: .[38;5;246m15:34:07 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp264 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'rm -f -- /builder/modules && cd -- /builder && git -C /builder/linux-kernel-latest/dummy-psu rev-parse HEAD >> modules && git -C /builder/linux-kernel-latest/dummy-backlight rev-parse HEAD >> modules && git -C /builder/linux-kernel-latest/v4l2loopback rev-parse HEAD >> modules'.[0m
+2026-12-06 15:34:16.826370 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[0mUsing executor qubes:disp1256..[0m
+2026-12-06 15:34:16.826496 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp1256 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c '/builder/plugins/fetch/scripts/create-archive /builder/linux-kernel-latest/dummy-psu dummy-psu-4602afb3f9aeab06.tar.gz dummy-psu/ && /builder/plugins/fetch/scripts/create-archive /builder/linux-kernel-latest/dummy-backlight dummy-backlight-33420931ad20f1e3.tar.gz dummy-backlight/ && /builder/plugins/fetch/scripts/create-archive /builder/linux-kernel-latest/v4l2loopback v4l2loopback-0f9ee86760b7f2be.tar.gz v4l2loopback/'.[0m
+2026-12-06 15:34:16.893227 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-06 15:34:16.893451 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -1.[0m
+2026-12-06 15:34:16.893979 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-06 15:34:16.913568 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-06 15:34:16.913662 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-06 15:34:16.913714 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' /builder/linux-kernel-latest/dummy-psu = --no-gitignore ']'.[0m
+2026-12-06 15:34:16.913725 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel-latest/dummy-psu.[0m
+2026-12-06 15:34:16.913733 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel-latest/dummy-psu.[0m
+2026-12-06 15:34:16.913741 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-06 15:34:16.913822 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_TARBALL_NAME=dummy-psu-4602afb3f9aeab06.tar.[0m
+2026-12-06 15:34:16.913829 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' xdummy-psu/ '!=' x ']'.[0m
+2026-12-06 15:34:16.913837 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=dummy-psu/.[0m
+2026-12-06 15:34:16.913845 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ pushd /builder/linux-kernel-latest/dummy-psu.[0m
+2026-12-06 15:34:16.913868 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/builder/linux-kernel-latest/dummy-psu ~.[0m
+2026-12-06 15:34:16.914864 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-06 15:34:16.939772 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1783647624.[0m
+2026-12-06 15:34:16.939931 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-06 15:34:16.940112 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-06 15:34:16.940143 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-06 15:34:16.943715 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-06 15:34:16.943792 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ tar --sort=name --mtime=@1783647624 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%dummy-psu/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude dummy-psu-4602afb3f9aeab06.tar -cf dummy-psu-4602afb3f9aeab06.tar ..[0m
+2026-12-06 15:34:16.948064 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-06 15:34:16.948131 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ gzip -fn dummy-psu-4602afb3f9aeab06.tar.[0m
+2026-12-06 15:34:16.952065 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ popd.[0m
+2026-12-06 15:34:16.952126 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m~.[0m
+2026-12-06 15:34:16.955668 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-06 15:34:16.955738 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -1.[0m
+2026-12-06 15:34:16.955752 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-06 15:34:16.956747 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-06 15:34:16.956783 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-06 15:34:16.956803 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' /builder/linux-kernel-latest/dummy-backlight = --no-gitignore ']'.[0m
+2026-12-06 15:34:16.957085 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel-latest/dummy-backlight.[0m
+2026-12-06 15:34:16.958822 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/builder/linux-kernel-latest/dummy-backlight ~.[0m
+2026-12-06 15:34:16.958920 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel-latest/dummy-backlight.[0m
+2026-12-06 15:34:16.958951 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-06 15:34:16.958984 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_TARBALL_NAME=dummy-backlight-33420931ad20f1e3.tar.[0m
+2026-12-06 15:34:16.959002 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' xdummy-backlight/ '!=' x ']'.[0m
+2026-12-06 15:34:16.959065 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=dummy-backlight/.[0m
+2026-12-06 15:34:16.959080 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ pushd /builder/linux-kernel-latest/dummy-backlight.[0m
+2026-12-06 15:34:16.959136 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-06 15:34:16.961789 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1600607528.[0m
+2026-12-06 15:34:16.965020 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-06 15:34:16.965293 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-06 15:34:16.965320 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-06 15:34:16.971545 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-06 15:34:16.971643 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ tar --sort=name --mtime=@1600607528 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%dummy-backlight/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude dummy-backlight-33420931ad20f1e3.tar -cf dummy-backlight-33420931ad20f1e3.tar ..[0m
+2026-12-06 15:34:16.977328 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-06 15:34:16.977473 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ gzip -fn dummy-backlight-33420931ad20f1e3.tar.[0m
+2026-12-06 15:34:16.981240 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ popd.[0m
+2026-12-06 15:34:16.981381 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m~.[0m
+2026-12-06 15:34:16.991904 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-06 15:34:16.992098 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -1.[0m
+2026-12-06 15:34:16.992114 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-06 15:34:16.996388 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-06 15:34:16.996620 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-06 15:34:16.996860 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' /builder/linux-kernel-latest/v4l2loopback = --no-gitignore ']'.[0m
+2026-12-06 15:34:16.996928 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel-latest/v4l2loopback.[0m
+2026-12-06 15:34:16.997369 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel-latest/v4l2loopback.[0m
+2026-12-06 15:34:16.997418 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-06 15:34:16.997569 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_TARBALL_NAME=v4l2loopback-0f9ee86760b7f2be.tar.[0m
+2026-12-06 15:34:16.997702 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' xv4l2loopback/ '!=' x ']'.[0m
+2026-12-06 15:34:16.997813 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=v4l2loopback/.[0m
+2026-12-06 15:34:16.997831 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ pushd /builder/linux-kernel-latest/v4l2loopback.[0m
+2026-12-06 15:34:16.998519 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/builder/linux-kernel-latest/v4l2loopback ~.[0m
+2026-12-06 15:34:16.998577 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-06 15:34:17.000881 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1782309052.[0m
+2026-12-06 15:34:17.001400 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-06 15:34:17.001438 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-06 15:34:17.001449 +0000 build-debian-devel: .[38;5;246m15:34:16 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-06 15:34:17.002614 +0000 build-debian-devel: .[38;5;246m15:34:17 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-06 15:34:17.002661 +0000 build-debian-devel: .[38;5;246m15:34:17 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ tar --sort=name --mtime=@1782309052 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%v4l2loopback/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude v4l2loopback-0f9ee86760b7f2be.tar -cf v4l2loopback-0f9ee86760b7f2be.tar ..[0m
+2026-12-06 15:34:17.005178 +0000 build-debian-devel: .[38;5;246m15:34:17 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-06 15:34:17.005241 +0000 build-debian-devel: .[38;5;246m15:34:17 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ gzip -fn v4l2loopback-0f9ee86760b7f2be.tar.[0m
+2026-12-06 15:34:17.019936 +0000 build-debian-devel: .[38;5;246m15:34:17 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ popd.[0m
+2026-12-06 15:34:17.020009 +0000 build-debian-devel: .[38;5;246m15:34:17 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m~.[0m
+2026-12-06 15:34:20.380491 +0000 build-debian-devel: .[38;5;246m15:34:20 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-06 15:34:20.380561 +0000 > closing log
