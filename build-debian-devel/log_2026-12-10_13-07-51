@@ -1,0 +1,84 @@
+2026-12-10 13:07:51.275661 +0000 > starting log
+2026-12-10 13:07:51.276579 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-10 13:07:51.276603 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-10 13:07:51.276613 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-10 13:07:51.276621 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-10 13:07:51.276628 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[38;5;246m>>   linux-kernel.[0m
+2026-12-10 13:07:51.276637 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[38;5;246m>>     commit-hash: 733174787f5f9df892d8bffb3000fb5ddbcb2d50.[0m
+2026-12-10 13:07:51.328540 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[38;5;246m>>     source-hash: 85081e013d8c39bba5351d861e52d34a0708ca7cf51f06438c60755d1db3cf8c38f3133cb4e8da2efdfdbf7d6c090af7e5ffe54a06abba41f2cb2184619ba345.[0m
+2026-12-10 13:07:51.328669 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-10 13:07:51.328849 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[38;5;246m>>   [<QubesDistribution vm-debian-12.amd64>, <QubesDistribution vm-debian-13.amd64>, <QubesDistribution vm-debian-14.amd64>].[0m
+2026-12-10 13:07:51.328889 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-10 13:07:51.360936 +0000 build-debian-devel: .[38;5;246m13:07:51 .[96m[qb.fetch.linux-kernel] .[0mlinux-kernel: source already fetched. Updating..[0m
+2026-12-10 13:07:58.575281 +0000 build-debian-devel: .[38;5;246m13:07:58 .[96m[qb.fetch.linux-kernel.fetch] .[0mUsing executor qubes:disp2377..[0m
+2026-12-10 13:07:58.575373 +0000 build-debian-devel: .[38;5;246m13:07:58 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp2377 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-linux-kernel.git /builder/linux-kernel /builder/keyring /builder/plugins/fetch/keys --git-branch stable-6.18 --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-10 13:08:01.558494 +0000 build-debian-devel: .[38;5;246m13:08:01 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-10 13:08:01.558570 +0000 build-debian-devel: .[38;5;246m13:08:01 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m---> Good tag 9eacf5c3db9381602607d507ed413ada8a620399..[0m
+2026-12-10 13:08:01.558615 +0000 build-debian-devel: .[38;5;246m13:08:01 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-10 13:08:01.558634 +0000 build-debian-devel: .[38;5;246m13:08:01 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m--> Merging....[0m
+2026-12-10 13:08:01.558643 +0000 build-debian-devel: .[38;5;246m13:08:01 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m--> Updating submodules.[0m
+2026-12-10 13:08:04.878267 +0000 build-debian-devel: .[38;5;246m13:08:04 .[96m[qb.fetch.linux-kernel] .[0mLog file: /home/user/builder-devel/logs/20261210T130750-linux-kernel.log.[0m
+2026-12-10 13:08:06.662775 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[0mUsing executor qubes:disp3580..[0m
+2026-12-10 13:08:06.662875 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp3580 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c '/builder/plugins/fetch/scripts/download-file --output-dir /builder/linux-kernel --file-name linux-6.18.66.tar.xz --file-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz --signature-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign --uncompress'.[0m
+2026-12-10 13:08:06.819935 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ unset OPTS GETOPT_COMPATIBLE FILE_URL FILE_CHECKSUM CHECKSUM_CMD SIGNATURE_URL PUBKEY_FILE OUTPUT_DIR FETCH_CMD.[0m
+2026-12-10 13:08:06.820036 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ getopt -o hf:u:s:o:x --long help,file-name:,file-url:,signature-url:,output-dir:,uncompress -n /builder/plugins/fetch/scripts/download-file -- --output-dir /builder/linux-kernel --file-name linux-6.18.66.tar.xz --file-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz --signature-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign --uncompress.[0m
+2026-12-10 13:08:06.821649 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ OPTS=' --output-dir '\''/builder/linux-kernel'\'' --file-name '\''linux-6.18.66.tar.xz'\'' --file-url '\''https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz'\'' --signature-url '\''https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign'\'' --uncompress --'.[0m
+2026-12-10 13:08:06.821725 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ eval set -- ' --output-dir '\''/builder/linux-kernel'\'' --file-name '\''linux-6.18.66.tar.xz'\'' --file-url '\''https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz'\'' --signature-url '\''https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign'\'' --uncompress --'.[0m
+2026-12-10 13:08:06.821741 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ set -- --output-dir /builder/linux-kernel --file-name linux-6.18.66.tar.xz --file-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz --signature-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign --uncompress --.[0m
+2026-12-10 13:08:06.821752 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 10 -gt 0 ]].[0m
+2026-12-10 13:08:06.821759 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-10 13:08:06.821790 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ OUTPUT_DIR=/builder/linux-kernel.[0m
+2026-12-10 13:08:06.821797 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.821803 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.821808 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 8 -gt 0 ]].[0m
+2026-12-10 13:08:06.821814 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-10 13:08:06.821822 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ FILE_NAME=linux-6.18.66.tar.xz.[0m
+2026-12-10 13:08:06.821843 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.821849 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.821867 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 6 -gt 0 ]].[0m
+2026-12-10 13:08:06.821873 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-10 13:08:06.821905 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ FILE_URL=https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz.[0m
+2026-12-10 13:08:06.821937 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.821942 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.821982 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 4 -gt 0 ]].[0m
+2026-12-10 13:08:06.821989 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-10 13:08:06.822019 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ SIGNATURE_URL=https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign.[0m
+2026-12-10 13:08:06.822036 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.822055 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.822072 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 2 -gt 0 ]].[0m
+2026-12-10 13:08:06.822090 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-10 13:08:06.822109 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ UNCOMPRESS=1.[0m
+2026-12-10 13:08:06.822114 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.822118 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-10 13:08:06.822125 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 0 -gt 0 ]].[0m
+2026-12-10 13:08:06.822186 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' -z https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz ']'.[0m
+2026-12-10 13:08:06.822207 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ FETCH_CMD=(curl --proto '=https' --proto-redir '=https' --tlsv1.2 --http1.1 -sSfL -o).[0m
+2026-12-10 13:08:06.822313 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' -z linux-6.18.66.tar.xz ']'.[0m
+2026-12-10 13:08:06.822411 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_linux-6.18.66.tar.xz.[0m
+2026-12-10 13:08:06.822437 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' -n /builder/linux-kernel ']'.[0m
+2026-12-10 13:08:06.822458 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ mkdir -p /builder/linux-kernel.[0m
+2026-12-10 13:08:06.824379 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ cd /builder/linux-kernel.[0m
+2026-12-10 13:08:06.824742 +0000 build-debian-devel: .[38;5;246m13:08:06 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ curl --proto =https --proto-redir =https --tlsv1.2 --http1.1 -sSfL -o untrusted_linux-6.18.66.tar.xz -- https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.xz.[0m
+2026-12-10 13:09:57.539415 +0000 build-debian-devel: .[38;5;246m13:09:57 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' 1 == 1 ']'.[0m
+2026-12-10 13:09:57.539506 +0000 build-debian-devel: .[38;5;246m13:09:57 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' linux-6.18.66.tar.xz '!=' linux-6.18.66.tar.xz ']'.[0m
+2026-12-10 13:09:57.539520 +0000 build-debian-devel: .[38;5;246m13:09:57 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' linux-6.18.66.tar '!=' linux-6.18.66.tar.xz ']'.[0m
+2026-12-10 13:09:57.539529 +0000 build-debian-devel: .[38;5;246m13:09:57 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ unxz untrusted_linux-6.18.66.tar.xz.[0m
+2026-12-10 13:10:00.378899 +0000 build-debian-devel: .[38;5;246m13:10:00 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_linux-6.18.66.tar.[0m
+2026-12-10 13:10:00.379588 +0000 build-debian-devel: .[38;5;246m13:10:00 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' -n https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign ']'.[0m
+2026-12-10 13:10:00.379862 +0000 build-debian-devel: .[38;5;246m13:10:00 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ basename https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign.[0m
+2026-12-10 13:10:00.383597 +0000 build-debian-devel: .[38;5;246m13:10:00 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ SIGNATURE_FILE_NAME=linux-6.18.66.tar.sign.[0m
+2026-12-10 13:10:00.383632 +0000 build-debian-devel: .[38;5;246m13:10:00 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ UNTRUSTED_SIGNATURE_FILE_NAME=untrusted_linux-6.18.66.tar.sign.[0m
+2026-12-10 13:10:00.383646 +0000 build-debian-devel: .[38;5;246m13:10:00 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ curl --proto =https --proto-redir =https --tlsv1.2 --http1.1 -sSfL -o untrusted_linux-6.18.66.tar.sign https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.66.tar.sign.[0m
+2026-12-10 13:10:07.923234 +0000 build-debian-devel: .[38;5;246m13:10:07 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246mqfile-agent: Fatal error: File copy: "No space left on device; Last file: untrusted_linux-6.18.66.tar" (error type: No space left on device).[0m
+2026-12-10 13:10:08.024443 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246mTraceback (most recent call last):.[0m
+2026-12-10 13:10:08.024510 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m  File "/usr/local/etc/qubes-rpc/qubesbuilder.FileCopyOut", line 48, in <module>.[0m
+2026-12-10 13:10:08.024523 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    main().[0m
+2026-12-10 13:10:08.024594 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    ~~~~^^.[0m
+2026-12-10 13:10:08.024621 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m  File "/usr/local/etc/qubes-rpc/qubesbuilder.FileCopyOut", line 44, in main.[0m
+2026-12-10 13:10:08.024630 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    subprocess.run(["/usr/lib/qubes/qfile-agent", str(src)], check=True).[0m
+2026-12-10 13:10:08.024638 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^.[0m
+2026-12-10 13:10:08.024645 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m  File "/usr/lib64/python3.14/subprocess.py", line 578, in run.[0m
+2026-12-10 13:10:08.024652 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    raise CalledProcessError(retcode, process.args,.[0m
+2026-12-10 13:10:08.024662 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m                             output=stdout, stderr=stderr).[0m
+2026-12-10 13:10:08.024672 +0000 build-debian-devel: .[38;5;246m13:10:08 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246msubprocess.CalledProcessError: Command '['/usr/lib/qubes/qfile-agent', '/builder/linux-kernel/untrusted_linux-6.18.66.tar']' returned non-zero exit status 1..[0m
+2026-12-10 13:10:09.366330 +0000 > closing log
