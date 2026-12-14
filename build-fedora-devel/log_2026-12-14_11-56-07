@@ -1,0 +1,24 @@
+2026-12-14 11:56:07.857223 +0000 > starting log
+2026-12-14 11:56:07.857528 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-14 11:56:07.857542 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-14 11:56:07.857550 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-14 11:56:07.857556 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-14 11:56:07.857561 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[38;5;246m>>   core-admin.[0m
+2026-12-14 11:56:07.857566 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[38;5;246m>>     commit-hash: e4f81ba169bc5cd467c26ab9cf7f2970497a07af.[0m
+2026-12-14 11:56:07.857574 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[38;5;246m>>     source-hash: 8df34f27892c152a1b86a4a5b5c211c2bdb836bd0998ca1c0a710fd1043cb156886892ef18a0daa28b3b51581045b4737e761da57e2bf78df4f619a357829f57.[0m
+2026-12-14 11:56:07.857579 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-14 11:56:07.857587 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[38;5;246m>>   [<QubesDistribution vm-fedora-43.x86_64>, <QubesDistribution vm-fedora-44.x86_64>, <QubesDistribution vm-fedora-45.x86_64>].[0m
+2026-12-14 11:56:07.857592 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-14 11:56:07.857598 +0000 build-fedora-devel: .[38;5;246m11:56:07 .[96m[qb.fetch.core-admin] .[0mcore-admin: source already fetched. Updating..[0m
+2026-12-14 11:56:11.225877 +0000 build-fedora-devel: .[38;5;246m11:56:11 .[96m[qb.fetch.core-admin.fetch] .[0mUsing executor qubes:disp7097..[0m
+2026-12-14 11:56:11.225959 +0000 build-fedora-devel: .[38;5;246m11:56:11 .[96m[qb.fetch.core-admin.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp7097 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-core-admin.git /builder/core-admin /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-14 11:56:13.257515 +0000 build-fedora-devel: .[38;5;246m11:56:13 .[96m[qb.fetch.core-admin.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-14 11:56:13.257627 +0000 build-fedora-devel: .[38;5;246m11:56:13 .[96m[qb.fetch.core-admin.fetch] .[38;5;246m---> Good tag c346fd9288869a60cade88f70b842c073bedbc7f..[0m
+2026-12-14 11:56:13.257640 +0000 build-fedora-devel: .[38;5;246m11:56:13 .[96m[qb.fetch.core-admin.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-14 11:56:13.257646 +0000 build-fedora-devel: .[38;5;246m11:56:13 .[96m[qb.fetch.core-admin.fetch] .[38;5;246m--> Merging....[0m
+2026-12-14 11:56:16.419534 +0000 build-fedora-devel: .[38;5;246m11:56:16 .[96m[qb.fetch.core-admin] .[0mLog file: /home/user/builder-fedora/logs/20261214T115607-core-admin.log.[0m
+2026-12-14 11:56:16.435121 +0000 build-fedora-devel: .[38;5;246m11:56:16 .[96m[qb.fetch.core-admin] .[38;5;246m['cd -- /builder', "git -C /builder/core-admin rev-parse 'HEAD^{}' >> hash", "git -C /builder/core-admin tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-14 11:56:26.109540 +0000 build-fedora-devel: .[38;5;246m11:56:26 .[96m[qb.fetch.core-admin.fetch] .[0mUsing executor qubes:disp5226..[0m
+2026-12-14 11:56:26.109608 +0000 build-fedora-devel: .[38;5;246m11:56:26 .[96m[qb.fetch.core-admin.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp5226 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/core-admin rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/core-admin tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-14 11:56:45.448313 +0000 build-fedora-devel: .[38;5;246m11:56:45 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-14 11:56:45.448386 +0000 > closing log
