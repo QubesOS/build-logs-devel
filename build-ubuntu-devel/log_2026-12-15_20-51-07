@@ -1,0 +1,107 @@
+2026-12-15 20:51:07.732044 +0000 > starting log
+2026-12-15 20:51:07.732744 +0000 build-ubuntu-devel: .[38;5;246m20:51:07 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-15 20:51:07.732789 +0000 build-ubuntu-devel: .[38;5;246m20:51:07 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-15 20:51:07.732800 +0000 build-ubuntu-devel: .[38;5;246m20:51:07 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-15 20:51:07.732808 +0000 build-ubuntu-devel: .[38;5;246m20:51:07 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-15 20:51:07.732816 +0000 build-ubuntu-devel: .[38;5;246m20:51:07 .[96m[qb] .[38;5;246m>>   python-pytest-asyncio.[0m
+2026-12-15 20:51:07.732823 +0000 build-ubuntu-devel: .[38;5;246m20:51:07 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-15 20:51:07.732831 +0000 build-ubuntu-devel: .[38;5;246m20:51:07 .[96m[qb] .[38;5;246m>>   [<QubesDistribution vm-ubuntu-24.04.amd64>].[0m
+2026-12-15 20:51:07.732842 +0000 build-ubuntu-devel: .[38;5;246m20:51:07 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-15 20:51:09.170210 +0000 build-ubuntu-devel: .[38;5;246m20:51:09 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[0mUsing executor qubes:disp8901..[0m
+2026-12-15 20:51:09.170324 +0000 build-ubuntu-devel: .[38;5;246m20:51:09 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp8901 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-python-pytest-asyncio.git /builder/python-pytest-asyncio /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-15 20:51:12.009337 +0000 build-ubuntu-devel: .[38;5;246m20:51:12 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-15 20:51:12.009409 +0000 build-ubuntu-devel: .[38;5;246m20:51:12 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m---> Good tag def4dde31066930c4e5d4e28e192c4c32bb4838f..[0m
+2026-12-15 20:51:12.009423 +0000 build-ubuntu-devel: .[38;5;246m20:51:12 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-15 20:51:12.009432 +0000 build-ubuntu-devel: .[38;5;246m20:51:12 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m--> Switching branch from main branch to main.[0m
+2026-12-15 20:51:15.162549 +0000 build-ubuntu-devel: .[38;5;246m20:51:15 .[96m[qb.fetch.python-pytest-asyncio] .[0mLog file: /home/user/builder-devel/logs/20261215T205107-python-pytest-asyncio.log.[0m
+2026-12-15 20:51:25.983644 +0000 build-ubuntu-devel: .[38;5;246m20:51:25 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[0mUsing executor qubes:disp9443..[0m
+2026-12-15 20:51:25.983722 +0000 build-ubuntu-devel: .[38;5;246m20:51:25 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp9443 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c '/builder/plugins/fetch/scripts/download-file --output-dir /builder/python-pytest-asyncio --file-name pytest_asyncio-1.4.0.tar.gz --file-url https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz'.[0m
+2026-12-15 20:51:26.021712 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ unset OPTS GETOPT_COMPATIBLE FILE_URL FILE_CHECKSUM CHECKSUM_CMD SIGNATURE_URL PUBKEY_FILE OUTPUT_DIR FETCH_CMD.[0m
+2026-12-15 20:51:26.023629 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ getopt -o hf:u:s:o:x --long help,file-name:,file-url:,signature-url:,output-dir:,uncompress -n /builder/plugins/fetch/scripts/download-file -- --output-dir /builder/python-pytest-asyncio --file-name pytest_asyncio-1.4.0.tar.gz --file-url https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:26.027312 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ OPTS=' --output-dir '\''/builder/python-pytest-asyncio'\'' --file-name '\''pytest_asyncio-1.4.0.tar.gz'\'' --file-url '\''https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz'\'' --'.[0m
+2026-12-15 20:51:26.027402 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ eval set -- ' --output-dir '\''/builder/python-pytest-asyncio'\'' --file-name '\''pytest_asyncio-1.4.0.tar.gz'\'' --file-url '\''https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz'\'' --'.[0m
+2026-12-15 20:51:26.027420 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ set -- --output-dir /builder/python-pytest-asyncio --file-name pytest_asyncio-1.4.0.tar.gz --file-url https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz --.[0m
+2026-12-15 20:51:26.027430 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 7 -gt 0 ]].[0m
+2026-12-15 20:51:26.027437 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:51:26.027489 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ OUTPUT_DIR=/builder/python-pytest-asyncio.[0m
+2026-12-15 20:51:26.027517 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:26.027527 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:26.027534 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 5 -gt 0 ]].[0m
+2026-12-15 20:51:26.027541 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:51:26.027564 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FILE_NAME=pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:26.027572 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:26.027580 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:26.027586 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 3 -gt 0 ]].[0m
+2026-12-15 20:51:26.027596 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:51:26.027608 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FILE_URL=https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:26.027635 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:26.028002 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:26.028097 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 1 -gt 0 ]].[0m
+2026-12-15 20:51:26.028113 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:51:26.028130 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:26.028138 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 0 -gt 0 ]].[0m
+2026-12-15 20:51:26.028148 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz ']'.[0m
+2026-12-15 20:51:26.028160 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FETCH_CMD=(curl --proto '=https' --proto-redir '=https' --tlsv1.2 --http1.1 -sSfL -o).[0m
+2026-12-15 20:51:26.028359 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z pytest_asyncio-1.4.0.tar.gz ']'.[0m
+2026-12-15 20:51:26.028393 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:26.028405 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n /builder/python-pytest-asyncio ']'.[0m
+2026-12-15 20:51:26.028413 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ mkdir -p /builder/python-pytest-asyncio.[0m
+2026-12-15 20:51:26.029513 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ cd /builder/python-pytest-asyncio.[0m
+2026-12-15 20:51:26.029561 +0000 build-ubuntu-devel: .[38;5;246m20:51:26 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ curl --proto =https --proto-redir =https --tlsv1.2 --http1.1 -sSfL -o untrusted_pytest_asyncio-1.4.0.tar.gz -- https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:27.415048 +0000 build-ubuntu-devel: .[38;5;246m20:51:27 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' '' == 1 ']'.[0m
+2026-12-15 20:51:27.415484 +0000 build-ubuntu-devel: .[38;5;246m20:51:27 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 20:51:29.803915 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246mUsing executor local:/tmp/1242290617195845c3e74d0/builder to run '['bash', '-c', '/home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts/verify-file --output-dir /home/user/builder-devel/tmp/tmpzm9jggh3 --untrusted-file /home/user/builder-devel/tmp/tmpzm9jggh3/untrusted_pytest_asyncio-1.4.0.tar.gz --checksum-cmd sha512sum --checksum-file /home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512']'..[0m
+2026-12-15 20:51:29.806649 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ unset OPTS GETOPT_COMPATIBLE UNTRUSTED_FILE FILE_CHECKSUM CHECKSUM_CMD UNTRUSTED_SIGNATURE_FILE SIGNATURE_URL OUTPUT_DIR.[0m
+2026-12-15 20:51:29.806734 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ getopt -o hf:c:m:s:p:o: --long help,untrusted-file:,checksum-file:,checksum-cmd:,untrusted-signature-file:,pubkey-file:,output-dir: -n /home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts/verify-file -- --output-dir /home/user/builder-devel/tmp/tmpzm9jggh3 --untrusted-file /home/user/builder-devel/tmp/tmpzm9jggh3/untrusted_pytest_asyncio-1.4.0.tar.gz --checksum-cmd sha512sum --checksum-file /home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512.[0m
+2026-12-15 20:51:29.807646 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ OPTS=' --output-dir '\''/home/user/builder-devel/tmp/tmpzm9jggh3'\'' --untrusted-file '\''/home/user/builder-devel/tmp/tmpzm9jggh3/untrusted_pytest_asyncio-1.4.0.tar.gz'\'' --checksum-cmd '\''sha512sum'\'' --checksum-file '\''/home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512'\'' --'.[0m
+2026-12-15 20:51:29.807697 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ eval set -- ' --output-dir '\''/home/user/builder-devel/tmp/tmpzm9jggh3'\'' --untrusted-file '\''/home/user/builder-devel/tmp/tmpzm9jggh3/untrusted_pytest_asyncio-1.4.0.tar.gz'\'' --checksum-cmd '\''sha512sum'\'' --checksum-file '\''/home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512'\'' --'.[0m
+2026-12-15 20:51:29.807721 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ set -- --output-dir /home/user/builder-devel/tmp/tmpzm9jggh3 --untrusted-file /home/user/builder-devel/tmp/tmpzm9jggh3/untrusted_pytest_asyncio-1.4.0.tar.gz --checksum-cmd sha512sum --checksum-file /home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 --.[0m
+2026-12-15 20:51:29.808712 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ PUBKEY_FILE=().[0m
+2026-12-15 20:51:29.808745 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 9 -gt 0 ]].[0m
+2026-12-15 20:51:29.808756 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:51:29.808765 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ OUTPUT_DIR=/home/user/builder-devel/tmp/tmpzm9jggh3.[0m
+2026-12-15 20:51:29.808773 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:29.808780 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:29.808786 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 7 -gt 0 ]].[0m
+2026-12-15 20:51:29.808793 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:51:29.808802 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ UNTRUSTED_FILE=/home/user/builder-devel/tmp/tmpzm9jggh3/untrusted_pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:29.808809 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:29.808816 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:29.808823 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 5 -gt 0 ]].[0m
+2026-12-15 20:51:29.808830 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:51:29.808838 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ CHECKSUM_CMD=sha512sum.[0m
+2026-12-15 20:51:29.808852 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:29.808859 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:29.808866 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 3 -gt 0 ]].[0m
+2026-12-15 20:51:29.808872 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:51:29.808881 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FILE_CHECKSUM=/home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512.[0m
+2026-12-15 20:51:29.808887 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:29.808894 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:29.808900 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 1 -gt 0 ]].[0m
+2026-12-15 20:51:29.808906 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:51:29.808912 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:51:29.808918 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 0 -gt 0 ]].[0m
+2026-12-15 20:51:29.808927 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z /home/user/builder-devel/tmp/tmpzm9jggh3/untrusted_pytest_asyncio-1.4.0.tar.gz ']'.[0m
+2026-12-15 20:51:29.808935 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n /home/user/builder-devel/tmp/tmpzm9jggh3 ']'.[0m
+2026-12-15 20:51:29.808942 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ mkdir -p /home/user/builder-devel/tmp/tmpzm9jggh3.[0m
+2026-12-15 20:51:29.809517 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ basename /home/user/builder-devel/tmp/tmpzm9jggh3/untrusted_pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:29.810384 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:29.810505 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FILE_NAME=pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:29.810594 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z /home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 ']'.[0m
+2026-12-15 20:51:29.810636 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n /home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 ']'.[0m
+2026-12-15 20:51:29.810651 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -e /home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 ']'.[0m
+2026-12-15 20:51:29.810661 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 20:51:29.810671 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z '' ']'.[0m
+2026-12-15 20:51:29.810683 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 20:51:29.810712 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 20:51:29.810727 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n /home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 ']'.[0m
+2026-12-15 20:51:29.810757 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z sha512sum ']'.[0m
+2026-12-15 20:51:29.812357 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ sha512sum --status -c /dev/fd/63.[0m
+2026-12-15 20:51:29.812395 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+++ cat /home/user/builder-devel/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512.[0m
+2026-12-15 20:51:29.812625 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ printf '%s  -\n' 29e05011f2f515b0ac517e43936bb853ec3aedc8016cdc3a0e3a97aa1a4b1f2e815db7e79f10d2edb59971a224c92229a1d9354d54f10a7fa9a04474afebd39c.[0m
+2026-12-15 20:51:29.814583 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ mv /home/user/builder-devel/tmp/tmpzm9jggh3/untrusted_pytest_asyncio-1.4.0.tar.gz /home/user/builder-devel/tmp/tmpzm9jggh3/pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:51:29.820237 +0000 build-ubuntu-devel: .[38;5;246m20:51:29 .[96m[qb.fetch.python-pytest-asyncio] .[38;5;246m['cd -- /builder', "git -C /builder/python-pytest-asyncio rev-parse 'HEAD^{}' >> hash", "git -C /builder/python-pytest-asyncio tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-15 20:51:36.213007 +0000 build-ubuntu-devel: .[38;5;246m20:51:36 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[0mUsing executor qubes:disp7764..[0m
+2026-12-15 20:51:36.213176 +0000 build-ubuntu-devel: .[38;5;246m20:51:36 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp7764 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/python-pytest-asyncio rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/python-pytest-asyncio tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-15 20:51:40.015609 +0000 build-ubuntu-devel: .[38;5;246m20:51:40 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-15 20:51:40.015725 +0000 > closing log
