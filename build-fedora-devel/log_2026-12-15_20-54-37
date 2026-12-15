@@ -1,0 +1,107 @@
+2026-12-15 20:54:37.825242 +0000 > starting log
+2026-12-15 20:54:37.825612 +0000 build-fedora-devel: .[38;5;246m20:54:37 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-15 20:54:37.825626 +0000 build-fedora-devel: .[38;5;246m20:54:37 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-15 20:54:37.825634 +0000 build-fedora-devel: .[38;5;246m20:54:37 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-15 20:54:37.825640 +0000 build-fedora-devel: .[38;5;246m20:54:37 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-15 20:54:37.825646 +0000 build-fedora-devel: .[38;5;246m20:54:37 .[96m[qb] .[38;5;246m>>   python-pytest-asyncio.[0m
+2026-12-15 20:54:37.825652 +0000 build-fedora-devel: .[38;5;246m20:54:37 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-15 20:54:37.825658 +0000 build-fedora-devel: .[38;5;246m20:54:37 .[96m[qb] .[38;5;246m>>   [<QubesDistribution host-fedora-41.x86_64>, <QubesDistribution vm-windows-10.x86_64>].[0m
+2026-12-15 20:54:37.825664 +0000 build-fedora-devel: .[38;5;246m20:54:37 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-15 20:54:38.720220 +0000 build-fedora-devel: .[38;5;246m20:54:38 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[0mUsing executor qubes:disp4908..[0m
+2026-12-15 20:54:38.720304 +0000 build-fedora-devel: .[38;5;246m20:54:38 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp4908 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-python-pytest-asyncio.git /builder/python-pytest-asyncio /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-15 20:54:40.627790 +0000 build-fedora-devel: .[38;5;246m20:54:40 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-15 20:54:40.627900 +0000 build-fedora-devel: .[38;5;246m20:54:40 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m---> Good tag def4dde31066930c4e5d4e28e192c4c32bb4838f..[0m
+2026-12-15 20:54:40.627915 +0000 build-fedora-devel: .[38;5;246m20:54:40 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-15 20:54:40.627923 +0000 build-fedora-devel: .[38;5;246m20:54:40 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m--> Switching branch from main branch to main.[0m
+2026-12-15 20:54:43.412621 +0000 build-fedora-devel: .[38;5;246m20:54:43 .[96m[qb.fetch.python-pytest-asyncio] .[0mLog file: /home/user/builder-host/logs/20261215T205437-python-pytest-asyncio.log.[0m
+2026-12-15 20:54:44.540816 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[0mUsing executor qubes:disp2666..[0m
+2026-12-15 20:54:44.540931 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp2666 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c '/builder/plugins/fetch/scripts/download-file --output-dir /builder/python-pytest-asyncio --file-name pytest_asyncio-1.4.0.tar.gz --file-url https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz'.[0m
+2026-12-15 20:54:44.745342 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ unset OPTS GETOPT_COMPATIBLE FILE_URL FILE_CHECKSUM CHECKSUM_CMD SIGNATURE_URL PUBKEY_FILE OUTPUT_DIR FETCH_CMD.[0m
+2026-12-15 20:54:44.745461 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ getopt -o hf:u:s:o:x --long help,file-name:,file-url:,signature-url:,output-dir:,uncompress -n /builder/plugins/fetch/scripts/download-file -- --output-dir /builder/python-pytest-asyncio --file-name pytest_asyncio-1.4.0.tar.gz --file-url https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:44.748482 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ OPTS=' --output-dir '\''/builder/python-pytest-asyncio'\'' --file-name '\''pytest_asyncio-1.4.0.tar.gz'\'' --file-url '\''https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz'\'' --'.[0m
+2026-12-15 20:54:44.748688 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ eval set -- ' --output-dir '\''/builder/python-pytest-asyncio'\'' --file-name '\''pytest_asyncio-1.4.0.tar.gz'\'' --file-url '\''https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz'\'' --'.[0m
+2026-12-15 20:54:44.748765 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ set -- --output-dir /builder/python-pytest-asyncio --file-name pytest_asyncio-1.4.0.tar.gz --file-url https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz --.[0m
+2026-12-15 20:54:44.748805 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 7 -gt 0 ]].[0m
+2026-12-15 20:54:44.748840 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:54:44.748878 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ OUTPUT_DIR=/builder/python-pytest-asyncio.[0m
+2026-12-15 20:54:44.748911 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:44.749267 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:44.749286 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 5 -gt 0 ]].[0m
+2026-12-15 20:54:44.749297 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:54:44.749306 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FILE_NAME=pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:44.749316 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:44.749323 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:44.749331 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 3 -gt 0 ]].[0m
+2026-12-15 20:54:44.749339 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:54:44.749349 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FILE_URL=https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:44.749356 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:44.749363 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:44.749371 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 1 -gt 0 ]].[0m
+2026-12-15 20:54:44.749378 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:54:44.749385 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:44.749412 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 0 -gt 0 ]].[0m
+2026-12-15 20:54:44.749453 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz ']'.[0m
+2026-12-15 20:54:44.749503 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FETCH_CMD=(curl --proto '=https' --proto-redir '=https' --tlsv1.2 --http1.1 -sSfL -o).[0m
+2026-12-15 20:54:44.749539 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z pytest_asyncio-1.4.0.tar.gz ']'.[0m
+2026-12-15 20:54:44.749582 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:44.749618 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n /builder/python-pytest-asyncio ']'.[0m
+2026-12-15 20:54:44.749656 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ mkdir -p /builder/python-pytest-asyncio.[0m
+2026-12-15 20:54:44.750665 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ cd /builder/python-pytest-asyncio.[0m
+2026-12-15 20:54:44.751279 +0000 build-fedora-devel: .[38;5;246m20:54:44 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ curl --proto =https --proto-redir =https --tlsv1.2 --http1.1 -sSfL -o untrusted_pytest_asyncio-1.4.0.tar.gz -- https://files.pythonhosted.org/packages/source/p/pytest_asyncio/pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:45.774165 +0000 build-fedora-devel: .[38;5;246m20:54:45 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' '' == 1 ']'.[0m
+2026-12-15 20:54:45.774228 +0000 build-fedora-devel: .[38;5;246m20:54:45 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 20:54:47.499087 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246mUsing executor local:/tmp/1358160609930245b6aa994/builder to run '['bash', '-c', '/home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts/verify-file --output-dir /home/user/builder-host/tmp/tmpb8ja892c --untrusted-file /home/user/builder-host/tmp/tmpb8ja892c/untrusted_pytest_asyncio-1.4.0.tar.gz --checksum-cmd sha512sum --checksum-file /home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512']'..[0m
+2026-12-15 20:54:47.503772 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ unset OPTS GETOPT_COMPATIBLE UNTRUSTED_FILE FILE_CHECKSUM CHECKSUM_CMD UNTRUSTED_SIGNATURE_FILE SIGNATURE_URL OUTPUT_DIR.[0m
+2026-12-15 20:54:47.504583 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ getopt -o hf:c:m:s:p:o: --long help,untrusted-file:,checksum-file:,checksum-cmd:,untrusted-signature-file:,pubkey-file:,output-dir: -n /home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts/verify-file -- --output-dir /home/user/builder-host/tmp/tmpb8ja892c --untrusted-file /home/user/builder-host/tmp/tmpb8ja892c/untrusted_pytest_asyncio-1.4.0.tar.gz --checksum-cmd sha512sum --checksum-file /home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512.[0m
+2026-12-15 20:54:47.505956 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ OPTS=' --output-dir '\''/home/user/builder-host/tmp/tmpb8ja892c'\'' --untrusted-file '\''/home/user/builder-host/tmp/tmpb8ja892c/untrusted_pytest_asyncio-1.4.0.tar.gz'\'' --checksum-cmd '\''sha512sum'\'' --checksum-file '\''/home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512'\'' --'.[0m
+2026-12-15 20:54:47.505995 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ eval set -- ' --output-dir '\''/home/user/builder-host/tmp/tmpb8ja892c'\'' --untrusted-file '\''/home/user/builder-host/tmp/tmpb8ja892c/untrusted_pytest_asyncio-1.4.0.tar.gz'\'' --checksum-cmd '\''sha512sum'\'' --checksum-file '\''/home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512'\'' --'.[0m
+2026-12-15 20:54:47.506012 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ set -- --output-dir /home/user/builder-host/tmp/tmpb8ja892c --untrusted-file /home/user/builder-host/tmp/tmpb8ja892c/untrusted_pytest_asyncio-1.4.0.tar.gz --checksum-cmd sha512sum --checksum-file /home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 --.[0m
+2026-12-15 20:54:47.506022 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ PUBKEY_FILE=().[0m
+2026-12-15 20:54:47.506030 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 9 -gt 0 ]].[0m
+2026-12-15 20:54:47.506036 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:54:47.506241 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ OUTPUT_DIR=/home/user/builder-host/tmp/tmpb8ja892c.[0m
+2026-12-15 20:54:47.506298 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:47.506354 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:47.506413 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 7 -gt 0 ]].[0m
+2026-12-15 20:54:47.506473 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:54:47.506544 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ UNTRUSTED_FILE=/home/user/builder-host/tmp/tmpb8ja892c/untrusted_pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:47.506597 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:47.506646 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:47.506698 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 5 -gt 0 ]].[0m
+2026-12-15 20:54:47.506751 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:54:47.506803 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ CHECKSUM_CMD=sha512sum.[0m
+2026-12-15 20:54:47.506887 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:47.506949 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:47.506998 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 3 -gt 0 ]].[0m
+2026-12-15 20:54:47.507076 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:54:47.507117 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FILE_CHECKSUM=/home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512.[0m
+2026-12-15 20:54:47.507179 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:47.507235 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:47.507334 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 1 -gt 0 ]].[0m
+2026-12-15 20:54:47.509354 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 20:54:47.509406 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 20:54:47.509433 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ [[ 0 -gt 0 ]].[0m
+2026-12-15 20:54:47.509445 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z /home/user/builder-host/tmp/tmpb8ja892c/untrusted_pytest_asyncio-1.4.0.tar.gz ']'.[0m
+2026-12-15 20:54:47.509479 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n /home/user/builder-host/tmp/tmpb8ja892c ']'.[0m
+2026-12-15 20:54:47.509519 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ mkdir -p /home/user/builder-host/tmp/tmpb8ja892c.[0m
+2026-12-15 20:54:47.509681 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ basename /home/user/builder-host/tmp/tmpb8ja892c/untrusted_pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:47.509736 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:47.509779 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ FILE_NAME=pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:47.509820 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z /home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 ']'.[0m
+2026-12-15 20:54:47.509875 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n /home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 ']'.[0m
+2026-12-15 20:54:47.509919 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -e /home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 ']'.[0m
+2026-12-15 20:54:47.509955 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 20:54:47.509991 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z '' ']'.[0m
+2026-12-15 20:54:47.510025 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 20:54:47.510073 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 20:54:47.510095 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -n /home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512 ']'.[0m
+2026-12-15 20:54:47.510114 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ '[' -z sha512sum ']'.[0m
+2026-12-15 20:54:47.510354 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ sha512sum --status -c /dev/fd/63.[0m
+2026-12-15 20:54:47.510453 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+++ cat /home/user/builder-host/sources/python-pytest-asyncio/pytest_asyncio-1.4.0.tar.gz.sha512.[0m
+2026-12-15 20:54:47.510538 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m++ printf '%s  -\n' 29e05011f2f515b0ac517e43936bb853ec3aedc8016cdc3a0e3a97aa1a4b1f2e815db7e79f10d2edb59971a224c92229a1d9354d54f10a7fa9a04474afebd39c.[0m
+2026-12-15 20:54:47.514112 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m+ mv /home/user/builder-host/tmp/tmpb8ja892c/untrusted_pytest_asyncio-1.4.0.tar.gz /home/user/builder-host/tmp/tmpb8ja892c/pytest_asyncio-1.4.0.tar.gz.[0m
+2026-12-15 20:54:47.517500 +0000 build-fedora-devel: .[38;5;246m20:54:47 .[96m[qb.fetch.python-pytest-asyncio] .[38;5;246m['cd -- /builder', "git -C /builder/python-pytest-asyncio rev-parse 'HEAD^{}' >> hash", "git -C /builder/python-pytest-asyncio tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-15 20:54:48.393673 +0000 build-fedora-devel: .[38;5;246m20:54:48 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[0mUsing executor qubes:disp3728..[0m
+2026-12-15 20:54:48.393744 +0000 build-fedora-devel: .[38;5;246m20:54:48 .[96m[qb.fetch.python-pytest-asyncio.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp3728 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/python-pytest-asyncio rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/python-pytest-asyncio tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-15 20:54:51.018523 +0000 build-fedora-devel: .[38;5;246m20:54:51 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-15 20:54:51.018635 +0000 > closing log
