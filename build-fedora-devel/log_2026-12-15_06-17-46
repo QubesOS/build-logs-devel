@@ -1,0 +1,229 @@
+2026-12-15 06:17:46.254998 +0000 > starting log
+2026-12-15 06:17:46.255241 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-15 06:17:46.255255 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-15 06:17:46.255264 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-15 06:17:46.255269 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-15 06:17:46.255275 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[38;5;246m>>   linux-kernel-latest.[0m
+2026-12-15 06:17:46.255281 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[38;5;246m>>     commit-hash: 18a5b15c8565381b2dd991be0f9edc3e698b16e6.[0m
+2026-12-15 06:17:46.288588 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[38;5;246m>>     source-hash: 50ebc52e2626e9efa670615d0d8bde729dfdc0d533e1f010de69a02c865fc3ded1c5e0bc8b42ec5ad4889309339a87bfc58c679ec09a251a0793df844f993955.[0m
+2026-12-15 06:17:46.288635 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-15 06:17:46.288668 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[38;5;246m>>   [<QubesDistribution host-fedora-41.x86_64>, <QubesDistribution vm-windows-10.x86_64>].[0m
+2026-12-15 06:17:46.288683 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-15 06:17:46.310791 +0000 build-fedora-devel: .[38;5;246m06:17:46 .[96m[qb.fetch.linux-kernel-latest] .[0mlinux-kernel-latest: source already fetched. Updating..[0m
+2026-12-15 06:17:48.732268 +0000 build-fedora-devel: .[38;5;246m06:17:48 .[96m[qb.fetch.linux-kernel-latest.fetch] .[0mUsing executor qubes:disp4990..[0m
+2026-12-15 06:17:48.732370 +0000 build-fedora-devel: .[38;5;246m06:17:48 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp4990 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-linux-kernel /builder/linux-kernel-latest /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-15 06:17:51.126216 +0000 build-fedora-devel: .[38;5;246m06:17:51 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-15 06:17:51.126296 +0000 build-fedora-devel: .[38;5;246m06:17:51 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m---> Good tag 72566d068278a59e9ab49935bc72ece41cad3ef7..[0m
+2026-12-15 06:17:51.126319 +0000 build-fedora-devel: .[38;5;246m06:17:51 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-15 06:17:51.126335 +0000 build-fedora-devel: .[38;5;246m06:17:51 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m--> Merging....[0m
+2026-12-15 06:17:51.126348 +0000 build-fedora-devel: .[38;5;246m06:17:51 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m--> Updating submodules.[0m
+2026-12-15 06:17:53.779238 +0000 build-fedora-devel: .[38;5;246m06:17:53 .[96m[qb.fetch.linux-kernel-latest] .[0mLog file: /home/user/builder-host/logs/20261215T045754-linux-kernel-latest.log.[0m
+2026-12-15 06:17:56.679092 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[0mUsing executor qubes:disp425..[0m
+2026-12-15 06:17:56.680353 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp425 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c '/builder/plugins/fetch/scripts/download-file --output-dir /builder/linux-kernel-latest --file-name linux-7.3.9.tar.xz --file-url https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz --signature-url https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign --uncompress'.[0m
+2026-12-15 06:17:56.812637 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ unset OPTS GETOPT_COMPATIBLE FILE_URL FILE_CHECKSUM CHECKSUM_CMD SIGNATURE_URL PUBKEY_FILE OUTPUT_DIR FETCH_CMD.[0m
+2026-12-15 06:17:56.812738 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ getopt -o hf:u:s:o:x --long help,file-name:,file-url:,signature-url:,output-dir:,uncompress -n /builder/plugins/fetch/scripts/download-file -- --output-dir /builder/linux-kernel-latest --file-name linux-7.3.9.tar.xz --file-url https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz --signature-url https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign --uncompress.[0m
+2026-12-15 06:17:56.815753 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ OPTS=' --output-dir '\''/builder/linux-kernel-latest'\'' --file-name '\''linux-7.3.9.tar.xz'\'' --file-url '\''https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz'\'' --signature-url '\''https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign'\'' --uncompress --'.[0m
+2026-12-15 06:17:56.815800 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ eval set -- ' --output-dir '\''/builder/linux-kernel-latest'\'' --file-name '\''linux-7.3.9.tar.xz'\'' --file-url '\''https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz'\'' --signature-url '\''https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign'\'' --uncompress --'.[0m
+2026-12-15 06:17:56.815906 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ set -- --output-dir /builder/linux-kernel-latest --file-name linux-7.3.9.tar.xz --file-url https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz --signature-url https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign --uncompress --.[0m
+2026-12-15 06:17:56.818022 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 10 -gt 0 ]].[0m
+2026-12-15 06:17:56.818054 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:17:56.818065 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ OUTPUT_DIR=/builder/linux-kernel-latest.[0m
+2026-12-15 06:17:56.818072 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.818079 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.818086 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 8 -gt 0 ]].[0m
+2026-12-15 06:17:56.818092 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:17:56.818116 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ FILE_NAME=linux-7.3.9.tar.xz.[0m
+2026-12-15 06:17:56.818123 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.818129 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.818135 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 6 -gt 0 ]].[0m
+2026-12-15 06:17:56.818141 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:17:56.818148 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ FILE_URL=https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz.[0m
+2026-12-15 06:17:56.818169 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.818178 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.818184 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 4 -gt 0 ]].[0m
+2026-12-15 06:17:56.818189 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:17:56.818196 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SIGNATURE_URL=https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign.[0m
+2026-12-15 06:17:56.818202 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.818208 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.823183 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 2 -gt 0 ]].[0m
+2026-12-15 06:17:56.825123 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:17:56.825269 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ UNCOMPRESS=1.[0m
+2026-12-15 06:17:56.825323 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.825694 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:17:56.826064 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 0 -gt 0 ]].[0m
+2026-12-15 06:17:56.826675 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -z https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz ']'.[0m
+2026-12-15 06:17:56.826710 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ FETCH_CMD=(curl --proto '=https' --proto-redir '=https' --tlsv1.2 --http1.1 -sSfL -o).[0m
+2026-12-15 06:17:56.826736 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -z linux-7.3.9.tar.xz ']'.[0m
+2026-12-15 06:17:56.826771 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_linux-7.3.9.tar.xz.[0m
+2026-12-15 06:17:56.826809 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -n /builder/linux-kernel-latest ']'.[0m
+2026-12-15 06:17:56.826844 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ mkdir -p /builder/linux-kernel-latest.[0m
+2026-12-15 06:17:56.826876 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ cd /builder/linux-kernel-latest.[0m
+2026-12-15 06:17:56.826940 +0000 build-fedora-devel: .[38;5;246m06:17:56 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ curl --proto =https --proto-redir =https --tlsv1.2 --http1.1 -sSfL -o untrusted_linux-7.3.9.tar.xz -- https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.xz.[0m
+2026-12-15 06:19:27.120871 +0000 build-fedora-devel: .[38;5;246m06:19:27 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' 1 == 1 ']'.[0m
+2026-12-15 06:19:27.120939 +0000 build-fedora-devel: .[38;5;246m06:19:27 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' linux-7.3.9.tar.xz '!=' linux-7.3.9.tar.xz ']'.[0m
+2026-12-15 06:19:27.120984 +0000 build-fedora-devel: .[38;5;246m06:19:27 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' linux-7.3.9.tar '!=' linux-7.3.9.tar.xz ']'.[0m
+2026-12-15 06:19:27.120993 +0000 build-fedora-devel: .[38;5;246m06:19:27 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ unxz untrusted_linux-7.3.9.tar.xz.[0m
+2026-12-15 06:19:30.361501 +0000 build-fedora-devel: .[38;5;246m06:19:30 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_linux-7.3.9.tar.[0m
+2026-12-15 06:19:30.361583 +0000 build-fedora-devel: .[38;5;246m06:19:30 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -n https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign ']'.[0m
+2026-12-15 06:19:30.361603 +0000 build-fedora-devel: .[38;5;246m06:19:30 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ basename https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign.[0m
+2026-12-15 06:19:30.365273 +0000 build-fedora-devel: .[38;5;246m06:19:30 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SIGNATURE_FILE_NAME=linux-7.3.9.tar.sign.[0m
+2026-12-15 06:19:30.365314 +0000 build-fedora-devel: .[38;5;246m06:19:30 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ UNTRUSTED_SIGNATURE_FILE_NAME=untrusted_linux-7.3.9.tar.sign.[0m
+2026-12-15 06:19:30.365332 +0000 build-fedora-devel: .[38;5;246m06:19:30 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ curl --proto =https --proto-redir =https --tlsv1.2 --http1.1 -sSfL -o untrusted_linux-7.3.9.tar.sign https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-7.3.9.tar.sign.[0m
+2026-12-15 06:19:41.591968 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246mUsing executor local:/tmp/1397936595287847f1baae2/builder to run '['bash', '-c', '/home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts/verify-file --output-dir /home/user/builder-host/tmp/tmpp0nzyb5a --untrusted-file /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar --untrusted-signature-file /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign --pubkey-file /home/user/builder-host/sources/linux-kernel-latest/kernel.org-2-key.asc --pubkey-file /home/user/builder-host/sources/linux-kernel-latest/kernel.org-1-key.asc']'..[0m
+2026-12-15 06:19:41.595380 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ unset OPTS GETOPT_COMPATIBLE UNTRUSTED_FILE FILE_CHECKSUM CHECKSUM_CMD UNTRUSTED_SIGNATURE_FILE SIGNATURE_URL OUTPUT_DIR.[0m
+2026-12-15 06:19:41.595893 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ getopt -o hf:c:m:s:p:o: --long help,untrusted-file:,checksum-file:,checksum-cmd:,untrusted-signature-file:,pubkey-file:,output-dir: -n /home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts/verify-file -- --output-dir /home/user/builder-host/tmp/tmpp0nzyb5a --untrusted-file /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar --untrusted-signature-file /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign --pubkey-file /home/user/builder-host/sources/linux-kernel-latest/kernel.org-2-key.asc --pubkey-file /home/user/builder-host/sources/linux-kernel-latest/kernel.org-1-key.asc.[0m
+2026-12-15 06:19:41.597945 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ OPTS=' --output-dir '\''/home/user/builder-host/tmp/tmpp0nzyb5a'\'' --untrusted-file '\''/home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar'\'' --untrusted-signature-file '\''/home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign'\'' --pubkey-file '\''/home/user/builder-host/sources/linux-kernel-latest/kernel.org-2-key.asc'\'' --pubkey-file '\''/home/user/builder-host/sources/linux-kernel-latest/kernel.org-1-key.asc'\'' --'.[0m
+2026-12-15 06:19:41.597978 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ eval set -- ' --output-dir '\''/home/user/builder-host/tmp/tmpp0nzyb5a'\'' --untrusted-file '\''/home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar'\'' --untrusted-signature-file '\''/home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign'\'' --pubkey-file '\''/home/user/builder-host/sources/linux-kernel-latest/kernel.org-2-key.asc'\'' --pubkey-file '\''/home/user/builder-host/sources/linux-kernel-latest/kernel.org-1-key.asc'\'' --'.[0m
+2026-12-15 06:19:41.597999 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ set -- --output-dir /home/user/builder-host/tmp/tmpp0nzyb5a --untrusted-file /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar --untrusted-signature-file /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign --pubkey-file /home/user/builder-host/sources/linux-kernel-latest/kernel.org-2-key.asc --pubkey-file /home/user/builder-host/sources/linux-kernel-latest/kernel.org-1-key.asc --.[0m
+2026-12-15 06:19:41.598006 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ PUBKEY_FILE=().[0m
+2026-12-15 06:19:41.598013 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 11 -gt 0 ]].[0m
+2026-12-15 06:19:41.598019 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:19:41.598026 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ OUTPUT_DIR=/home/user/builder-host/tmp/tmpp0nzyb5a.[0m
+2026-12-15 06:19:41.598032 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598038 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598044 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 9 -gt 0 ]].[0m
+2026-12-15 06:19:41.598050 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:19:41.598057 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ UNTRUSTED_FILE=/home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.[0m
+2026-12-15 06:19:41.598063 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598069 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598075 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 7 -gt 0 ]].[0m
+2026-12-15 06:19:41.598080 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:19:41.598087 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ UNTRUSTED_SIGNATURE_FILE=/home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign.[0m
+2026-12-15 06:19:41.598093 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598114 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598121 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 5 -gt 0 ]].[0m
+2026-12-15 06:19:41.598127 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:19:41.598133 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ PUBKEY_FILE+=("$2").[0m
+2026-12-15 06:19:41.598139 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598144 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598149 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 3 -gt 0 ]].[0m
+2026-12-15 06:19:41.598154 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:19:41.598159 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ PUBKEY_FILE+=("$2").[0m
+2026-12-15 06:19:41.598164 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598169 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598175 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 1 -gt 0 ]].[0m
+2026-12-15 06:19:41.598180 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-15 06:19:41.598185 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ shift.[0m
+2026-12-15 06:19:41.598190 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ [[ 0 -gt 0 ]].[0m
+2026-12-15 06:19:41.598196 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -z /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar ']'.[0m
+2026-12-15 06:19:41.598203 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -n /home/user/builder-host/tmp/tmpp0nzyb5a ']'.[0m
+2026-12-15 06:19:41.598209 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ mkdir -p /home/user/builder-host/tmp/tmpp0nzyb5a.[0m
+2026-12-15 06:19:41.599335 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ basename /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.[0m
+2026-12-15 06:19:41.600887 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_linux-7.3.9.tar.[0m
+2026-12-15 06:19:41.600903 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ FILE_NAME=linux-7.3.9.tar.[0m
+2026-12-15 06:19:41.600912 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -z '' ']'.[0m
+2026-12-15 06:19:41.600920 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -z /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign ']'.[0m
+2026-12-15 06:19:41.600927 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 06:19:41.600935 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -n /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign ']'.[0m
+2026-12-15 06:19:41.600943 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -z /home/user/builder-host/sources/linux-kernel-latest/kernel.org-2-key.asc ']'.[0m
+2026-12-15 06:19:41.600950 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -z /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign ']'.[0m
+2026-12-15 06:19:41.600957 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -n /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign ']'.[0m
+2026-12-15 06:19:41.600965 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' '!' -e /home/user/builder-host/sources/linux-kernel-latest/kernel.org-2-key.asc ']'.[0m
+2026-12-15 06:19:41.600974 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -n '' ']'.[0m
+2026-12-15 06:19:41.600981 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -n /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign ']'.[0m
+2026-12-15 06:19:41.600989 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' -n /home/user/builder-host/sources/linux-kernel-latest/kernel.org-2-key.asc ']'.[0m
+2026-12-15 06:19:41.600996 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ basename /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign.[0m
+2026-12-15 06:19:41.602136 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ UNTRUSTED_SIGNATURE_FILE_NAME=untrusted_linux-7.3.9.tar.sign.[0m
+2026-12-15 06:19:41.602185 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SIGNATURE_FILE_NAME=linux-7.3.9.tar.sign.[0m
+2026-12-15 06:19:41.602224 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ mktemp -d.[0m
+2026-12-15 06:19:41.603372 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ keyring_dir=/tmp/tmp.Z0s30ac3mI.[0m
+2026-12-15 06:19:41.603389 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ sq toolbox keyring merge.[0m
+2026-12-15 06:19:41.612573 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ sq keyring merge --output /tmp/tmp.Z0s30ac3mI/keyring /home/user/builder-host/sources/linux-kernel-latest/kernel.org-2-key.asc /home/user/builder-host/sources/linux-kernel-latest/kernel.org-1-key.asc.[0m
+2026-12-15 06:19:41.622451 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ sq packet dearmor --output /tmp/tmp.Z0s30ac3mI/keyring.gpg /tmp/tmp.Z0s30ac3mI/keyring.[0m
+2026-12-15 06:19:41.627559 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ sqv --version.[0m
+2026-12-15 06:19:41.628765 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ sqv_version='sqv 1.5.0 (sequoia-openpgp 2.4.0, using OpenSSL 3.5.7)'.[0m
+2026-12-15 06:19:41.628791 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ printf '%s\n' 'sqv 1.2.0' 'sqv 1.5.0 (sequoia-openpgp 2.4.0, using OpenSSL 3.5.7)'.[0m
+2026-12-15 06:19:41.628848 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ sort -VC.[0m
+2026-12-15 06:19:41.630260 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ dirname /home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts/verify-file.[0m
+2026-12-15 06:19:41.630640 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ script_dir=/home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts.[0m
+2026-12-15 06:19:41.630670 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ export SEQUOIA_CRYPTO_POLICY=/home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts/sequoia-crypto-policy.toml.[0m
+2026-12-15 06:19:41.630693 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SEQUOIA_CRYPTO_POLICY=/home/user/qubes-builderv2/qubesbuilder/plugins/fetch/scripts/sequoia-crypto-policy.toml.[0m
+2026-12-15 06:19:41.630719 +0000 build-fedora-devel: .[38;5;246m06:19:41 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ sqv --keyring /tmp/tmp.Z0s30ac3mI/keyring /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.[0m
+2026-12-15 06:19:44.873029 +0000 build-fedora-devel: .[38;5;246m06:19:44 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m647F28654894E3BD457199BE38DBBDC86092693E.[0m
+2026-12-15 06:19:44.874968 +0000 build-fedora-devel: .[38;5;246m06:19:44 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ mv /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar.sign /home/user/builder-host/tmp/tmpp0nzyb5a/linux-7.3.9.tar.sign.[0m
+2026-12-15 06:19:44.891196 +0000 build-fedora-devel: .[38;5;246m06:19:44 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ rm -rf /tmp/tmp.Z0s30ac3mI.[0m
+2026-12-15 06:19:44.893697 +0000 build-fedora-devel: .[38;5;246m06:19:44 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ mv /home/user/builder-host/tmp/tmpp0nzyb5a/untrusted_linux-7.3.9.tar /home/user/builder-host/tmp/tmpp0nzyb5a/linux-7.3.9.tar.[0m
+2026-12-15 06:19:46.690624 +0000 build-fedora-devel: .[38;5;246m06:19:46 .[96m[qb.fetch.linux-kernel-latest] .[38;5;246m['cd -- /builder', "git -C /builder/linux-kernel-latest rev-parse 'HEAD^{}' >> hash", "git -C /builder/linux-kernel-latest tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-15 06:19:49.220161 +0000 build-fedora-devel: .[38;5;246m06:19:49 .[96m[qb.fetch.linux-kernel-latest.fetch] .[0mUsing executor qubes:disp563..[0m
+2026-12-15 06:19:49.220260 +0000 build-fedora-devel: .[38;5;246m06:19:49 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp563 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/linux-kernel-latest rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/linux-kernel-latest tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-15 06:19:54.133603 +0000 build-fedora-devel: .[38;5;246m06:19:54 .[96m[qb.fetch.linux-kernel-latest.fetch] .[0mUsing executor qubes:disp2636..[0m
+2026-12-15 06:19:54.133731 +0000 build-fedora-devel: .[38;5;246m06:19:54 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp2636 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'rm -f -- /builder/modules && cd -- /builder && git -C /builder/linux-kernel-latest/dummy-psu rev-parse HEAD >> modules && git -C /builder/linux-kernel-latest/dummy-backlight rev-parse HEAD >> modules && git -C /builder/linux-kernel-latest/v4l2loopback rev-parse HEAD >> modules'.[0m
+2026-12-15 06:20:00.273262 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[0mUsing executor qubes:disp8562..[0m
+2026-12-15 06:20:00.273406 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp8562 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c '/builder/plugins/fetch/scripts/create-archive /builder/linux-kernel-latest/dummy-psu dummy-psu-4602afb3f9aeab06.tar.gz dummy-psu/ && /builder/plugins/fetch/scripts/create-archive /builder/linux-kernel-latest/dummy-backlight dummy-backlight-33420931ad20f1e3.tar.gz dummy-backlight/ && /builder/plugins/fetch/scripts/create-archive /builder/linux-kernel-latest/v4l2loopback v4l2loopback-0f9ee86760b7f2be.tar.gz v4l2loopback/'.[0m
+2026-12-15 06:20:00.357272 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -1.[0m
+2026-12-15 06:20:00.358016 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-15 06:20:00.358059 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-15 06:20:00.368683 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-15 06:20:00.368756 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-15 06:20:00.368816 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' /builder/linux-kernel-latest/dummy-psu = --no-gitignore ']'.[0m
+2026-12-15 06:20:00.368828 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel-latest/dummy-psu.[0m
+2026-12-15 06:20:00.370003 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel-latest/dummy-psu.[0m
+2026-12-15 06:20:00.370057 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-15 06:20:00.370129 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_TARBALL_NAME=dummy-psu-4602afb3f9aeab06.tar.[0m
+2026-12-15 06:20:00.370140 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' xdummy-psu/ '!=' x ']'.[0m
+2026-12-15 06:20:00.370147 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=dummy-psu/.[0m
+2026-12-15 06:20:00.370159 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ pushd /builder/linux-kernel-latest/dummy-psu.[0m
+2026-12-15 06:20:00.370167 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-15 06:20:00.370174 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/builder/linux-kernel-latest/dummy-psu ~.[0m
+2026-12-15 06:20:00.395452 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1783647624.[0m
+2026-12-15 06:20:00.396664 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-15 06:20:00.396686 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-15 06:20:00.396694 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-15 06:20:00.400377 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-15 06:20:00.400427 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ tar --sort=name --mtime=@1783647624 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%dummy-psu/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude dummy-psu-4602afb3f9aeab06.tar -cf dummy-psu-4602afb3f9aeab06.tar ..[0m
+2026-12-15 06:20:00.402596 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-15 06:20:00.402636 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ gzip -fn dummy-psu-4602afb3f9aeab06.tar.[0m
+2026-12-15 06:20:00.406681 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ popd.[0m
+2026-12-15 06:20:00.406727 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m~.[0m
+2026-12-15 06:20:00.408730 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-15 06:20:00.408764 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -1.[0m
+2026-12-15 06:20:00.408773 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-15 06:20:00.410493 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-15 06:20:00.410546 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-15 06:20:00.410559 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' /builder/linux-kernel-latest/dummy-backlight = --no-gitignore ']'.[0m
+2026-12-15 06:20:00.410572 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel-latest/dummy-backlight.[0m
+2026-12-15 06:20:00.411547 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel-latest/dummy-backlight.[0m
+2026-12-15 06:20:00.411614 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-15 06:20:00.411650 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_TARBALL_NAME=dummy-backlight-33420931ad20f1e3.tar.[0m
+2026-12-15 06:20:00.411660 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' xdummy-backlight/ '!=' x ']'.[0m
+2026-12-15 06:20:00.411685 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=dummy-backlight/.[0m
+2026-12-15 06:20:00.411695 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ pushd /builder/linux-kernel-latest/dummy-backlight.[0m
+2026-12-15 06:20:00.411775 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/builder/linux-kernel-latest/dummy-backlight ~.[0m
+2026-12-15 06:20:00.411847 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-15 06:20:00.413604 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1600607528.[0m
+2026-12-15 06:20:00.413932 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-15 06:20:00.413979 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-15 06:20:00.414064 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-15 06:20:00.415291 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-15 06:20:00.415330 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ tar --sort=name --mtime=@1600607528 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%dummy-backlight/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude dummy-backlight-33420931ad20f1e3.tar -cf dummy-backlight-33420931ad20f1e3.tar ..[0m
+2026-12-15 06:20:00.417015 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-15 06:20:00.417041 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ gzip -fn dummy-backlight-33420931ad20f1e3.tar.[0m
+2026-12-15 06:20:00.418162 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ popd.[0m
+2026-12-15 06:20:00.418196 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m~.[0m
+2026-12-15 06:20:00.421411 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ tar --version.[0m
+2026-12-15 06:20:00.421463 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ awk '{print $4}'.[0m
+2026-12-15 06:20:00.421479 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -1.[0m
+2026-12-15 06:20:00.423873 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ TAR_VERSION=1.35.[0m
+2026-12-15 06:20:00.423953 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ exclude_opts=(--exclude-vcs-ignores).[0m
+2026-12-15 06:20:00.423967 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' /builder/linux-kernel-latest/v4l2loopback = --no-gitignore ']'.[0m
+2026-12-15 06:20:00.423977 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ readlink -f /builder/linux-kernel-latest/v4l2loopback.[0m
+2026-12-15 06:20:00.425205 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_SRC=/builder/linux-kernel-latest/v4l2loopback.[0m
+2026-12-15 06:20:00.425263 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_TYPE=gz.[0m
+2026-12-15 06:20:00.425298 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_TARBALL_NAME=v4l2loopback-0f9ee86760b7f2be.tar.[0m
+2026-12-15 06:20:00.425308 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' xv4l2loopback/ '!=' x ']'.[0m
+2026-12-15 06:20:00.425316 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ GIT_ARCHIVE_PREFIX=v4l2loopback/.[0m
+2026-12-15 06:20:00.425323 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ pushd /builder/linux-kernel-latest/v4l2loopback.[0m
+2026-12-15 06:20:00.425330 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ git log -1 --format=%ct.[0m
+2026-12-15 06:20:00.425574 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m/builder/linux-kernel-latest/v4l2loopback ~.[0m
+2026-12-15 06:20:00.427962 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ SOURCE_DATE_EPOCH=1782309052.[0m
+2026-12-15 06:20:00.428391 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ printf '%s\n' 1.35 1.28.[0m
+2026-12-15 06:20:00.428425 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ sort -V.[0m
+2026-12-15 06:20:00.428438 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m++ head -n1.[0m
+2026-12-15 06:20:00.429660 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ '[' 1.28 == 1.28 ']'.[0m
+2026-12-15 06:20:00.429703 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ tar --sort=name --mtime=@1782309052 --owner=0 --group=0 --numeric-owner --mode=go=rX '--xform=s%^\./%v4l2loopback/%' --exclude-vcs-ignores --exclude-ignore=.tarignore --exclude pkgs --exclude '.git/*' --exclude v4l2loopback-0f9ee86760b7f2be.tar -cf v4l2loopback-0f9ee86760b7f2be.tar ..[0m
+2026-12-15 06:20:00.432758 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ case "$GIT_ARCHIVE_TYPE" in.[0m
+2026-12-15 06:20:00.432793 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ gzip -fn v4l2loopback-0f9ee86760b7f2be.tar.[0m
+2026-12-15 06:20:00.447576 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m+ popd.[0m
+2026-12-15 06:20:00.447657 +0000 build-fedora-devel: .[38;5;246m06:20:00 .[96m[qb.fetch.linux-kernel-latest.fetch] .[38;5;246m~.[0m
+2026-12-15 06:20:04.333403 +0000 build-fedora-devel: .[38;5;246m06:20:04 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-15 06:20:04.333554 +0000 > closing log
