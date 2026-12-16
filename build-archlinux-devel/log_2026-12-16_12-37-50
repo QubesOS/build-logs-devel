@@ -1,0 +1,84 @@
+2026-12-16 12:37:50.566060 +0000 > starting log
+2026-12-16 12:37:50.566501 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-16 12:37:50.566516 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-16 12:37:50.566524 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-16 12:37:50.566531 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-16 12:37:50.566537 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[38;5;246m>>   linux-kernel.[0m
+2026-12-16 12:37:50.566543 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[38;5;246m>>     commit-hash: bca48be27d32876ff03a27b5348d6cf18e4427f5.[0m
+2026-12-16 12:37:50.622958 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[38;5;246m>>     source-hash: 308c77d9ed69b43fdae2383e5214a48894743a1e0ef8cdd44c2f89637b74926ce9f332c2f30cd8eb976e7b8017e35a2f070679ddb73e5d539f945590a90c569f.[0m
+2026-12-16 12:37:50.623031 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-16 12:37:50.623057 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[38;5;246m>>   [<QubesDistribution vm-archlinux-rolling.x86_64>].[0m
+2026-12-16 12:37:50.623068 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-16 12:37:50.653931 +0000 build-archlinux-devel: .[38;5;246m12:37:50 .[96m[qb.fetch.linux-kernel] .[0mlinux-kernel: source already fetched. Updating..[0m
+2026-12-16 12:37:55.152634 +0000 build-archlinux-devel: .[38;5;246m12:37:55 .[96m[qb.fetch.linux-kernel.fetch] .[0mUsing executor qubes:disp8808..[0m
+2026-12-16 12:37:55.153109 +0000 build-archlinux-devel: .[38;5;246m12:37:55 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp8808 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-linux-kernel.git /builder/linux-kernel /builder/keyring /builder/plugins/fetch/keys --git-branch stable-6.18 --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-16 12:37:57.502343 +0000 build-archlinux-devel: .[38;5;246m12:37:57 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-16 12:37:57.502460 +0000 build-archlinux-devel: .[38;5;246m12:37:57 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m---> Good tag 642bd9cb94a6e3efa550cee9ff006ea3e9a45f58..[0m
+2026-12-16 12:37:57.502475 +0000 build-archlinux-devel: .[38;5;246m12:37:57 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-16 12:37:57.502485 +0000 build-archlinux-devel: .[38;5;246m12:37:57 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m--> Merging....[0m
+2026-12-16 12:37:57.502492 +0000 build-archlinux-devel: .[38;5;246m12:37:57 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m--> Updating submodules.[0m
+2026-12-16 12:38:02.454474 +0000 build-archlinux-devel: .[38;5;246m12:38:02 .[96m[qb.fetch.linux-kernel] .[0mLog file: /home/user/builder-devel/logs/20261216T123750-linux-kernel.log.[0m
+2026-12-16 12:38:05.037264 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[0mUsing executor qubes:disp8603..[0m
+2026-12-16 12:38:05.037468 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp8603 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c '/builder/plugins/fetch/scripts/download-file --output-dir /builder/linux-kernel --file-name linux-6.18.68.tar.xz --file-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.xz --signature-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.sign --uncompress'.[0m
+2026-12-16 12:38:05.270585 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ unset OPTS GETOPT_COMPATIBLE FILE_URL FILE_CHECKSUM CHECKSUM_CMD SIGNATURE_URL PUBKEY_FILE OUTPUT_DIR FETCH_CMD.[0m
+2026-12-16 12:38:05.270684 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ getopt -o hf:u:s:o:x --long help,file-name:,file-url:,signature-url:,output-dir:,uncompress -n /builder/plugins/fetch/scripts/download-file -- --output-dir /builder/linux-kernel --file-name linux-6.18.68.tar.xz --file-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.xz --signature-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.sign --uncompress.[0m
+2026-12-16 12:38:05.276582 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ OPTS=' --output-dir '\''/builder/linux-kernel'\'' --file-name '\''linux-6.18.68.tar.xz'\'' --file-url '\''https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.xz'\'' --signature-url '\''https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.sign'\'' --uncompress --'.[0m
+2026-12-16 12:38:05.276663 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ eval set -- ' --output-dir '\''/builder/linux-kernel'\'' --file-name '\''linux-6.18.68.tar.xz'\'' --file-url '\''https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.xz'\'' --signature-url '\''https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.sign'\'' --uncompress --'.[0m
+2026-12-16 12:38:05.276683 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ set -- --output-dir /builder/linux-kernel --file-name linux-6.18.68.tar.xz --file-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.xz --signature-url https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.sign --uncompress --.[0m
+2026-12-16 12:38:05.276698 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 10 -gt 0 ]].[0m
+2026-12-16 12:38:05.276706 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-16 12:38:05.276716 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ OUTPUT_DIR=/builder/linux-kernel.[0m
+2026-12-16 12:38:05.276723 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.276731 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.276739 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 8 -gt 0 ]].[0m
+2026-12-16 12:38:05.276746 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-16 12:38:05.276754 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ FILE_NAME=linux-6.18.68.tar.xz.[0m
+2026-12-16 12:38:05.276762 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.276770 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.276777 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 6 -gt 0 ]].[0m
+2026-12-16 12:38:05.276784 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-16 12:38:05.276793 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ FILE_URL=https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.xz.[0m
+2026-12-16 12:38:05.276801 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.276827 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.276835 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 4 -gt 0 ]].[0m
+2026-12-16 12:38:05.276845 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-16 12:38:05.278369 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ SIGNATURE_URL=https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.sign.[0m
+2026-12-16 12:38:05.278475 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.278495 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.278504 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 2 -gt 0 ]].[0m
+2026-12-16 12:38:05.278511 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ case "$1" in.[0m
+2026-12-16 12:38:05.278516 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ UNCOMPRESS=1.[0m
+2026-12-16 12:38:05.278521 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.278526 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ shift.[0m
+2026-12-16 12:38:05.278531 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ [[ 0 -gt 0 ]].[0m
+2026-12-16 12:38:05.278537 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' -z https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.xz ']'.[0m
+2026-12-16 12:38:05.278545 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ FETCH_CMD=(curl --proto '=https' --proto-redir '=https' --tlsv1.2 --http1.1 -sSfL -o).[0m
+2026-12-16 12:38:05.278551 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' -z linux-6.18.68.tar.xz ']'.[0m
+2026-12-16 12:38:05.278558 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_linux-6.18.68.tar.xz.[0m
+2026-12-16 12:38:05.278564 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' -n /builder/linux-kernel ']'.[0m
+2026-12-16 12:38:05.278571 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ mkdir -p /builder/linux-kernel.[0m
+2026-12-16 12:38:05.278807 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ cd /builder/linux-kernel.[0m
+2026-12-16 12:38:05.278818 +0000 build-archlinux-devel: .[38;5;246m12:38:05 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ curl --proto =https --proto-redir =https --tlsv1.2 --http1.1 -sSfL -o untrusted_linux-6.18.68.tar.xz -- https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.xz.[0m
+2026-12-16 12:39:59.862740 +0000 build-archlinux-devel: .[38;5;246m12:39:59 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' 1 == 1 ']'.[0m
+2026-12-16 12:39:59.862815 +0000 build-archlinux-devel: .[38;5;246m12:39:59 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' linux-6.18.68.tar.xz '!=' linux-6.18.68.tar.xz ']'.[0m
+2026-12-16 12:39:59.862835 +0000 build-archlinux-devel: .[38;5;246m12:39:59 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' linux-6.18.68.tar '!=' linux-6.18.68.tar.xz ']'.[0m
+2026-12-16 12:39:59.862851 +0000 build-archlinux-devel: .[38;5;246m12:39:59 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ unxz untrusted_linux-6.18.68.tar.xz.[0m
+2026-12-16 12:40:02.330221 +0000 build-archlinux-devel: .[38;5;246m12:40:02 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ UNTRUSTED_FILE_NAME=untrusted_linux-6.18.68.tar.[0m
+2026-12-16 12:40:02.330327 +0000 build-archlinux-devel: .[38;5;246m12:40:02 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ '[' -n https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.sign ']'.[0m
+2026-12-16 12:40:02.332206 +0000 build-archlinux-devel: .[38;5;246m12:40:02 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m++ basename https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.sign.[0m
+2026-12-16 12:40:02.334802 +0000 build-archlinux-devel: .[38;5;246m12:40:02 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ SIGNATURE_FILE_NAME=linux-6.18.68.tar.sign.[0m
+2026-12-16 12:40:02.334829 +0000 build-archlinux-devel: .[38;5;246m12:40:02 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ UNTRUSTED_SIGNATURE_FILE_NAME=untrusted_linux-6.18.68.tar.sign.[0m
+2026-12-16 12:40:02.334843 +0000 build-archlinux-devel: .[38;5;246m12:40:02 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m+ curl --proto =https --proto-redir =https --tlsv1.2 --http1.1 -sSfL -o untrusted_linux-6.18.68.tar.sign https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-6.18.68.tar.sign.[0m
+2026-12-16 12:40:11.598252 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246mqfile-agent: Fatal error: File copy: "No space left on device; Last file: untrusted_linux-6.18.68.tar" (error type: No space left on device).[0m
+2026-12-16 12:40:11.712530 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246mTraceback (most recent call last):.[0m
+2026-12-16 12:40:11.712625 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m  File "/usr/local/etc/qubes-rpc/qubesbuilder.FileCopyOut", line 48, in <module>.[0m
+2026-12-16 12:40:11.712651 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    main().[0m
+2026-12-16 12:40:11.712668 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    ~~~~^^.[0m
+2026-12-16 12:40:11.712766 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m  File "/usr/local/etc/qubes-rpc/qubesbuilder.FileCopyOut", line 44, in main.[0m
+2026-12-16 12:40:11.712785 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    subprocess.run(["/usr/lib/qubes/qfile-agent", str(src)], check=True).[0m
+2026-12-16 12:40:11.712829 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^.[0m
+2026-12-16 12:40:11.712844 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m  File "/usr/lib64/python3.14/subprocess.py", line 578, in run.[0m
+2026-12-16 12:40:11.712859 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m    raise CalledProcessError(retcode, process.args,.[0m
+2026-12-16 12:40:11.712878 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246m                             output=stdout, stderr=stderr).[0m
+2026-12-16 12:40:11.712899 +0000 build-archlinux-devel: .[38;5;246m12:40:11 .[96m[qb.fetch.linux-kernel.fetch] .[38;5;246msubprocess.CalledProcessError: Command '['/usr/lib/qubes/qfile-agent', '/builder/linux-kernel/untrusted_linux-6.18.68.tar']' returned non-zero exit status 1..[0m
+2026-12-16 12:40:13.357290 +0000 > closing log
