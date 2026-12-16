@@ -1,0 +1,24 @@
+2026-12-16 20:51:20.530822 +0000 > starting log
+2026-12-16 20:51:20.532004 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[38;5;246m> starting build with log.[0m
+2026-12-16 20:51:20.532028 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[38;5;246m>> args:.[0m
+2026-12-16 20:51:20.532037 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[38;5;246m>>   ().[0m
+2026-12-16 20:51:20.532045 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[38;5;246m>> component:.[0m
+2026-12-16 20:51:20.532052 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[38;5;246m>>   anaconda-addon.[0m
+2026-12-16 20:51:20.532059 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[38;5;246m>>     commit-hash: d19b7de1a14db30e59918a16077499faa7c2bb16.[0m
+2026-12-16 20:51:20.532069 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[38;5;246m>>     source-hash: 7b8a6fa67e12332918b35bc2c7fa57b8ffbb6dbf667bcced61c42ad921a8d433a0295b574f152259098650965fc6a859fa9e600c8c512fc99ee209dfa2a25598.[0m
+2026-12-16 20:51:20.532076 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[38;5;246m>> distributions:.[0m
+2026-12-16 20:51:20.532088 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[38;5;246m>>   [<QubesDistribution vm-debian-12.amd64>, <QubesDistribution vm-debian-13.amd64>, <QubesDistribution vm-debian-14.amd64>].[0m
+2026-12-16 20:51:20.532095 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb] .[0mRunning stages: fetch.[0m
+2026-12-16 20:51:20.532106 +0000 build-debian-devel: .[38;5;246m20:51:20 .[96m[qb.fetch.anaconda-addon] .[0manaconda-addon: source already fetched. Updating..[0m
+2026-12-16 20:51:21.607052 +0000 build-debian-devel: .[38;5;246m20:51:21 .[96m[qb.fetch.anaconda-addon.fetch] .[0mUsing executor qubes:disp4701..[0m
+2026-12-16 20:51:21.607153 +0000 build-debian-devel: .[38;5;246m20:51:21 .[96m[qb.fetch.anaconda-addon.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp4701 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd /builder && /builder/plugins/fetch/scripts/get-and-verify-source.py https://github.com/QubesOS/qubes-anaconda-addon.git /builder/anaconda-addon /builder/keyring /builder/plugins/fetch/keys --git-branch main --minimum-distinct-maintainers 1 --maintainer 0064428F455451B3EBE78A7F063938BA42CFA724 --maintainer 274E12AB03F2FE293765FC06DA0434BC706E1FCF'.[0m
+2026-12-16 20:51:24.921592 +0000 build-debian-devel: .[38;5;246m20:51:24 .[96m[qb.fetch.anaconda-addon.fetch] .[38;5;246m--> Verifying tags....[0m
+2026-12-16 20:51:24.921700 +0000 build-debian-devel: .[38;5;246m20:51:24 .[96m[qb.fetch.anaconda-addon.fetch] .[38;5;246m---> Good tag 5ed4627f9d103a9d6b3c8854c47a9d9671a39688..[0m
+2026-12-16 20:51:24.921712 +0000 build-debian-devel: .[38;5;246m20:51:24 .[96m[qb.fetch.anaconda-addon.fetch] .[38;5;246mEnough distinct tag signatures. Found 1, mandatory minimum is 1..[0m
+2026-12-16 20:51:24.921721 +0000 build-debian-devel: .[38;5;246m20:51:24 .[96m[qb.fetch.anaconda-addon.fetch] .[38;5;246m--> Merging....[0m
+2026-12-16 20:51:27.288992 +0000 build-debian-devel: .[38;5;246m20:51:27 .[96m[qb.fetch.anaconda-addon] .[0mLog file: /home/user/builder-devel/logs/20261216T205120-anaconda-addon.log.[0m
+2026-12-16 20:51:27.298627 +0000 build-debian-devel: .[38;5;246m20:51:27 .[96m[qb.fetch.anaconda-addon] .[38;5;246m['cd -- /builder', "git -C /builder/anaconda-addon rev-parse 'HEAD^{}' >> hash", "git -C /builder/anaconda-addon tag --points-at HEAD --list 'v*' >> vtags"].[0m
+2026-12-16 20:51:28.189696 +0000 build-debian-devel: .[38;5;246m20:51:28 .[96m[qb.fetch.anaconda-addon.fetch] .[0mUsing executor qubes:disp2696..[0m
+2026-12-16 20:51:28.189766 +0000 build-debian-devel: .[38;5;246m20:51:28 .[96m[qb.fetch.anaconda-addon.fetch] .[38;5;246m/usr/bin/qvm-run-vm -- disp2696 env -- VERBOSE=1 DEBUG=1 BACKEND_VMM=xen bash -c 'cd -- /builder && git -C /builder/anaconda-addon rev-parse '"'"'HEAD^{}'"'"' >> hash && git -C /builder/anaconda-addon tag --points-at HEAD --list '"'"'v*'"'"' >> vtags'.[0m
+2026-12-16 20:51:30.073679 +0000 build-debian-devel: .[38;5;246m20:51:30 .[96m[qb] .[38;5;246m> done.[0m
+2026-12-16 20:51:30.073776 +0000 > closing log
